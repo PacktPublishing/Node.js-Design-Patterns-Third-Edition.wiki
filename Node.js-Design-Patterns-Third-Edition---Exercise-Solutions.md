@@ -16,7 +16,7 @@ No exercises in this chapter
 
 ### 3.1 A simple event
 
-No solution yet, please submit yours :)
+[Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3.1/index.js)
 
 ### 3.2 Ticker
 
