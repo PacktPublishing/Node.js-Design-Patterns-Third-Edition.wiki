@@ -1,0 +1,1 @@
+For more information on Node.js Design Patterns, check out the [official website](https://www.nodejsdesignpatterns.com)
