@@ -4,12 +4,12 @@ If you have completed some of them and want to share your solution please sugges
 
 ## Chapter 1: The Node.js Platform
 
-No exercises in this chapter
+No exercise in this chapter
 
 
 ## Chapter 2: The Module System
 
-No exercises in this chapter
+No exercise in this chapter
 
 
 ## Chapter 3: Callbacks and Events
