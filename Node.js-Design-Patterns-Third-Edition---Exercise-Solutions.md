@@ -16,35 +16,35 @@ No exercise in this chapter
 
 ### 3.1 A simple event
 
-- [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
+- [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 
 ### 3.2 Ticker
 
-- [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3.2/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
+- [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.2/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://gist.github.com/stuartambient/7485f29ace060eb6600ca61195d590a6) ([@stuartambient](https://github.com/stuartambient/))
 
 ### 3.3 A simple modification
 
-- [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3.3/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
+- [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.3/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 
 ### 3.4 Playing with errors
 
-- [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3.4/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
+- [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.4/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 
 
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
 
 ### 4.1 File concatenation
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 
 ### 4.2 List files recursively
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.2/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 
 ### 4.3 Recursive find
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.3/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 
 
 ## Chapter 5: Asynchronous Control Flow Patterns with Promises and Async/Await
