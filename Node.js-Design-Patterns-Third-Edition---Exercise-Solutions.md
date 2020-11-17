@@ -16,19 +16,19 @@ No exercise in this chapter
 
 ### 3.1 A simple event
 
-[Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3.1/index.js)
+[Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3.1/index.mjs)
 
 ### 3.2 Ticker
 
-No solution yet, please submit yours :)
+[Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3.2/index.mjs)
 
 ### 3.3 A simple modification
 
-No solution yet, please submit yours :)
+[Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3.3/index.mjs)
 
 ### 3.4 Playing with errors
 
-No solution yet, please submit yours :)
+[Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3.4/index.mjs)
 
 
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
