@@ -51,7 +51,7 @@ No exercise in this chapter
 
 ### 5.1 Dissecting `Promise.all()`
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/5/5.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 
 ### 5.2 TaskQueue with promises
 
