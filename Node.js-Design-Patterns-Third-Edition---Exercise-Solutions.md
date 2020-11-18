@@ -30,6 +30,7 @@ No exercise in this chapter
 ### 3.4 Playing with errors
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.4/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
+- [Solution](https://gist.github.com/stuartambient/d7f4c16fb7af21b2ae8197bfabcb7ac1) ([@stuartambient](https://github.com/stuartambient/))
 
 
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
