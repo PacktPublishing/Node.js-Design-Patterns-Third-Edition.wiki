@@ -1,6 +1,18 @@
-In this page, we will collect solutions for the exercises proposed in the book.
+In this page, we are collecting solutions for the exercises proposed in the book directly from the readers.
 
-If you have completed some of them and want to share your solution please suggest an edit for this page and link your repository with the solution.
+If you have completed some of them and want to share your solution, please edit this page and link your repository (or gist) with the solution.
+
+This is the expected format for a new entry:
+
+```markdown
+- [Solution](<LINK TO YOUR SOLUTION>) ([@<YOUR GITHUB USERNAME>](<YOUR GITHUB PROFILE URL>))
+```
+
+Make sure to use the preview mode, to validate that your entry will be shown correctly!
+
+Thank you! 🤩
+
+
 
 ## Chapter 1: The Node.js Platform
 
