@@ -58,6 +58,7 @@ No exercise in this chapter
 ### 4.3 Recursive find
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.3/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
+[Solution](https://gist.github.com/stuartambient/b96fcb65d58e2916cad6f84ab380337c) ([@stuartambient](https://github.com/stuartambient))
 
 
 ## Chapter 5: Asynchronous Control Flow Patterns with Promises and Async/Await
