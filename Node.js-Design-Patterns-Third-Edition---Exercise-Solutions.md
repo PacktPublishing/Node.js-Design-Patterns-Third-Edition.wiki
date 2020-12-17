@@ -44,7 +44,6 @@ No exercise in this chapter
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.4/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://gist.github.com/stuartambient/d7f4c16fb7af21b2ae8197bfabcb7ac1) ([@stuartambient](https://github.com/stuartambient/))
 
-
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
 
 ### 4.1 File concatenation
@@ -58,9 +57,8 @@ No exercise in this chapter
 ### 4.3 Recursive find
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.3/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
-
 - [Solution](https://gist.github.com/stuartambient/b96fcb65d58e2916cad6f84ab380337c) ([@stuartambient](https://github.com/stuartambient))
-
+- [Solution](https://github.com/Jack-Barry/Node.js-Design-Patterns-Third-Edition/blob/chapters/4/04-asynchronous-control-flow-patterns-with-callbacks/eoc-exercises/4_3_recursive_find.js) ([@Jack-Barry](https://github.com/Jack-Barry))
 
 ## Chapter 5: Asynchronous Control Flow Patterns with Promises and Async/Await
 
