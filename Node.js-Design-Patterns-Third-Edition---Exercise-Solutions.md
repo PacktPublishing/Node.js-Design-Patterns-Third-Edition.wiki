@@ -65,10 +65,11 @@ No exercise in this chapter
 ### 5.1 Dissecting `Promise.all()`
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/5/5.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
+- [Solution](https://github.com/Jack-Barry/Node.js-Design-Patterns-Third-Edition/blob/chapters/5/05-asynchronous-control-flow-patterns-with-promises-and-async-await/eoc-exercises/5_1_promise_all.js) ([@Jack-Barry](https://github.com/Jack-Barry))
 
 ### 5.2 TaskQueue with promises
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/Jack-Barry/Node.js-Design-Patterns-Third-Edition/blob/chapters/5/05-asynchronous-control-flow-patterns-with-promises-and-async-await/eoc-exercises/5_2_TaskQueue_async_await.js) ([@Jack-Barry](https://github.com/Jack-Barry))
 
 ### 5.3 Producer-consumer with promises
 
