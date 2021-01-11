@@ -73,7 +73,6 @@ No exercise in this chapter
 
 ### 5.3 Producer-consumer with promises
 
-No solution yet, please submit yours :)
 - [Solution](https://gist.github.com/stuartambient/ab33f27380381709cf9a67a31fa32d97) ([@stuartambient](https://github.com/stuartambient))
 
 ### 5.4 An asynchronous `map()`
