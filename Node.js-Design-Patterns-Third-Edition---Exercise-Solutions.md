@@ -77,7 +77,7 @@ No exercise in this chapter
 
 ### 5.4 An asynchronous `map()`
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/Jack-Barry/Node.js-Design-Patterns-Third-Edition/blob/chapters/5/05-asynchronous-control-flow-patterns-with-promises-and-async-await/eoc-exercises/5_4_async_map.js) ([@Jack-Barry](https://github.com/Jack-Barry))
 
 
 ## Chapter 6: Coding with Streams
