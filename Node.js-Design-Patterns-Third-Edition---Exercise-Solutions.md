@@ -30,25 +30,32 @@ No exercise in this chapter
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.1-simple-event.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+
 ### 3.2 Ticker
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.2/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://gist.github.com/stuartambient/7485f29ace060eb6600ca61195d590a6) ([@stuartambient](https://github.com/stuartambient/))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.2-ticker.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 3.3 A simple modification
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.3/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.3-ticker-mod.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 3.4 Playing with errors
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.4/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://gist.github.com/stuartambient/d7f4c16fb7af21b2ae8197bfabcb7ac1) ([@stuartambient](https://github.com/stuartambient/))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.4-ticker-error-mod.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
 
 ### 4.1 File concatenation
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
+
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/04-callback-patterns/4.1-file-concat.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 4.2 List files recursively
 
