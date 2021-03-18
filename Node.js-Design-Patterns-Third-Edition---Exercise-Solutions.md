@@ -54,19 +54,20 @@ No exercise in this chapter
 ### 4.1 File concatenation
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
-
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/04-callback-patterns/4.1-file-concat.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 4.2 List files recursively
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.2/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://github.com/MattLongCode/katas/blob/master/node-design-pattern-solutions/chapters/4/4.2_list_files_recursively/listNestedFiles.js) ([@MattLongCode](https://github.com/MattLongCode))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/04-callback-patterns/4.2-list-files-recursively.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 4.3 Recursive find
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.3/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://gist.github.com/stuartambient/b96fcb65d58e2916cad6f84ab380337c) ([@stuartambient](https://github.com/stuartambient))
 - [Solution](https://github.com/Jack-Barry/Node.js-Design-Patterns-Third-Edition/blob/chapters/4/04-asynchronous-control-flow-patterns-with-callbacks/eoc-exercises/4_3_recursive_find.js) ([@Jack-Barry](https://github.com/Jack-Barry))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/04-callback-patterns/4.3-recursive-find.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ## Chapter 5: Asynchronous Control Flow Patterns with Promises and Async/Await
 
