@@ -56,6 +56,7 @@ No exercise in this chapter
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/04-callback-patterns/4.1-file-concat.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/hshahsahebi/nodejs_design_patterns/tree/master/4/4-1-ConcatFiles) ([@hshahsahebi](https://github.com/hshahsahebi))
 
 ### 4.2 List files recursively
 
