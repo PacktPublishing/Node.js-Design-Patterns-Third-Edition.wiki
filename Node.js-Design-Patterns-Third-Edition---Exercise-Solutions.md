@@ -29,8 +29,8 @@ No exercise in this chapter
 ### 3.1 A simple event
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
-
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.1-simple-event.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/hshahsahebi/nodejs_design_patterns/tree/master/3/3-1-SimpleEvent) ([@hshahsahebi](https://github.com/hshahsahebi))
 
 ### 3.2 Ticker
 
@@ -48,6 +48,7 @@ No exercise in this chapter
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.4/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://gist.github.com/stuartambient/d7f4c16fb7af21b2ae8197bfabcb7ac1) ([@stuartambient](https://github.com/stuartambient/))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.4-ticker-error-mod.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/hshahsahebi/nodejs_design_patterns/tree/master/3/3-2-3-4-Ticker) ([@hshahsahebi](https://github.com/hshahsahebi))
 
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
 
