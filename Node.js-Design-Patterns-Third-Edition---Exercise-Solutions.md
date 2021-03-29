@@ -97,7 +97,7 @@ No exercise in this chapter
 
 ### 6.1 Data compression efficiency
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/ahmdsolmn/Node-js-design-patterns/blob/main/exercises/6-streams/1-compression-comparison.js) ([@ahmdsolmn](<https://github.com/ahmdsolmn>))
 
 ### 6.2 Stream data processing
 
