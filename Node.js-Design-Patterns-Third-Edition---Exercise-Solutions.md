@@ -104,7 +104,7 @@ No exercise in this chapter
 
 ### 6.2 Stream data processing
 
-[Solution](https://gist.github.com/lomm28/f7051da95a3b4d2262e0c7e2fdd12449) ([@lomm28](https://github.com/lomm28))
+- [Solution](https://gist.github.com/lomm28/f7051da95a3b4d2262e0c7e2fdd12449) ([@lomm28](https://github.com/lomm28))
 
 ### 6.3 File share over TCP
 
