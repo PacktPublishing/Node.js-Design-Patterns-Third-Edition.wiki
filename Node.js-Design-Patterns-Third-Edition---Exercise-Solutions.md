@@ -39,7 +39,7 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/stuartambient/7485f29ace060eb6600ca61195d590a6) ([@stuartambient](https://github.com/stuartambient/))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.2-ticker.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/jormartin77/NodeJSDesignPatterns/tree/master/CH03/3.2Ticker) ([@jormartin77](https://github.com/jormartin77))
-- [Solution](https://github.com/chengyil/node-pattern/blob/master/chap3/src/timer.js) [Test]()https://github.com/chengyil/node-pattern/blob/master/chap3/test/timer.spec.js ([@chengyil](https://github.com/chengyil))
+- [Solution](https://github.com/chengyil/node-pattern/blob/master/chap3/src/timer.js) [Test](https://github.com/chengyil/node-pattern/blob/master/chap3/test/timer.spec.js) ([@chengyil](https://github.com/chengyil))
 
 
 ### 3.3 A simple modification
