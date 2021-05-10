@@ -54,6 +54,7 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/stuartambient/d7f4c16fb7af21b2ae8197bfabcb7ac1) ([@stuartambient](https://github.com/stuartambient/))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.4-ticker-error-mod.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/hshahsahebi/nodejs_design_patterns/tree/master/3/3-2-3-4-Ticker) ([@hshahsahebi](https://github.com/hshahsahebi))
+- [Solution](https://github.com/chengyil/node-pattern/blob/master/chap3/src/errorTimer.js) [[Test](https://github.com/chengyil/node-pattern/blob/master/chap3/test/errorTimer.spec.js)] ([@chengyil](https://github.com/chengyil))
 
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
 
