@@ -99,7 +99,7 @@ No exercise in this chapter
 
 - [Solution](https://github.com/Jack-Barry/Node.js-Design-Patterns-Third-Edition/blob/chapters/5/05-asynchronous-control-flow-patterns-with-promises-and-async-await/eoc-exercises/5_4_async_map.js) ([@Jack-Barry](https://github.com/Jack-Barry))
 - [Solution](https://gist.github.com/stuartambient/24641833137b50e653a451cbca2c13d2) ([@stuartambient](https://github.com/stuartambient))
-- [Solution](https://gist.github.com/frabnt/24396cfb175631185418d11cbee83576) ([@nebarf](https://github.com/nebarf))
+- [Solution](https://gist.github.com/nebarf/24396cfb175631185418d11cbee83576) ([@nebarf](https://github.com/nebarf))
 
 ## Chapter 6: Coding with Streams
 
