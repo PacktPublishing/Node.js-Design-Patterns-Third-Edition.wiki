@@ -124,7 +124,7 @@ No solution yet, please submit yours :)
 
 ### 7.1 Console color factory
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/suduttablr/node-js-design-patterns-exercises/tree/main/7.1) ([@suduttablr](https://github.com/suduttablr))
 
 ### 7.2 Request builder
 
