@@ -128,7 +128,7 @@ No solution yet, please submit yours :)
 
 ### 7.2 Request builder
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/suduttablr/node-js-design-patterns-exercises/tree/main/7.2) ([@suduttablr](https://github.com/suduttablr))
 
 ### 7.3 A tamper-free queue
 
