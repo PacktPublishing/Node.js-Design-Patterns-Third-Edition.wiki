@@ -143,7 +143,7 @@ No solution yet, please submit yours :)
 
 ### 8.2 Timestamped logs
 
-No solution yet, please submit yours :)
+- [Solution](https://gist.github.com/CedricSch/0c66dee0297df3bb61041570beda811d) ([@cedricsch](https://github.com/CedricSch))
 
 ### 8.3 Colored console output
 
