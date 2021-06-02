@@ -147,7 +147,7 @@ No solution yet, please submit yours :)
 
 ### 8.3 Colored console output
 
-No solution yet, please submit yours :)
+- [Solution](https://gist.github.com/CedricSch/58a595aab5108969da0f67fe42572341) ([@cedricsch](https://github.com/CedricSch))
 
 ### 8.4 Virtual filesystem
 
