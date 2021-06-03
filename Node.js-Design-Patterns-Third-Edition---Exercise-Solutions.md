@@ -139,7 +139,7 @@ No solution yet, please submit yours :)
 
 ### 8.1 HTTP client cache
 
-No solution yet, please submit yours :)
+- [Solution](https://gist.github.com/CedricSch/6265bdce306f6367ec8d9ccbc2c0b7f5) ([@cedricsch](https://github.com/CedricSch))
 
 ### 8.2 Timestamped logs
 
