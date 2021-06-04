@@ -133,7 +133,7 @@ No solution yet, please submit yours :)
 ### 7.3 A tamper-free queue
 
 - [Solution](https://gist.github.com/CedricSch/f822e7b235e548637e570c88fd6471d2) ([@cedricsch](https://github.com/CedricSch))
-
+- [Solution](https://gist.github.com/nebarf/6a02686a7fa57f0460a7d0d4e3897685) ([@nebarf])(https://github.com/nebarf)
 
 ## Chapter 8: Structural Design Patterns
 
