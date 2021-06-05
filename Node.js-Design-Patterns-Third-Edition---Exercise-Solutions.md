@@ -161,8 +161,7 @@ No solution yet, please submit yours :)
 ## Chapter 9: Behavioral Design Patterns
 
 ### Exercise 9.1 Logging with Strategy
-
-No solution yet, please submit yours :)
+- [Solution](https://gist.github.com/nebarf/ccfd71cadd5545284b1f344109602e8f) ([@nebarf](https://github.com/nebarf))
 
 ### Exercise 9.2 Logging with Template
 
