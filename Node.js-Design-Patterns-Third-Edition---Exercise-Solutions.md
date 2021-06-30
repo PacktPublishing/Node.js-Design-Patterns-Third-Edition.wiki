@@ -151,7 +151,7 @@ No solution yet, please submit yours :)
 
 ### 8.4 Virtual filesystem
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/eslamelkholy/Nodejs-Design-Patterns-Virtual-File-System) ([@eslamelkholy](https://github.com/eslamelkholy))
 
 ### 8.5 The lazy buffer
 
