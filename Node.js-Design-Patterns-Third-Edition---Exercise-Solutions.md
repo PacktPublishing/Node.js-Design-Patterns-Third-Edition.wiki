@@ -72,6 +72,7 @@ No exercise in this chapter
 - [Solution](https://github.com/MattLongCode/katas/blob/master/node-design-pattern-solutions/chapters/4/4.2_list_files_recursively/listNestedFiles.js) ([@MattLongCode](https://github.com/MattLongCode))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/04-callback-patterns/4.2-list-files-recursively.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/hshahsahebi/nodejs_design_patterns/tree/master/4/4-2-ListFilesRecursively) ([@hshahsahebi](https://github.com/hshahsahebi))
+- [Solution](https://github.com/bboydflo/nodejs-design-patterns-exercises/blob/main/04-asynchronous-control-flow-patterns-with-callbacks/4.2-list-nested-files.js) ([@bboydflo](https://github.com/bboydflo))
 
 ### 4.3 Recursive find
 
