@@ -166,7 +166,7 @@ No solution yet, please submit yours :)
 
 ### 8.5 The lazy buffer
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/08-structural-design-patterns/exercise_8.5)([@davide-88](https://github.com/davide-88))
 
 
 ## Chapter 9: Behavioral Design Patterns
