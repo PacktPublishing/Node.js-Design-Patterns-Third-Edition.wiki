@@ -32,7 +32,7 @@ No exercise in this chapter
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.1-simple-event.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/hshahsahebi/nodejs_design_patterns/tree/master/3/3-1-SimpleEvent) ([@hshahsahebi](https://github.com/hshahsahebi))
 - [Solution](https://github.com/jormartin77/NodeJSDesignPatterns/tree/master/CH03/3.1ASimpleEvent) ([@jormartin77](https://github.com/jormartin77))
-- [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/tree/main/ch3/a-simple-event) ([@dragons0458](https://github.com/Dragons0458))
+- [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/blob/main/ch3/a-simple-event/main.js) ([@dragons0458](https://github.com/Dragons0458))
 
 ### 3.2 Ticker
 
@@ -41,13 +41,14 @@ No exercise in this chapter
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.2-ticker.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/jormartin77/NodeJSDesignPatterns/tree/master/CH03/3.2Ticker) ([@jormartin77](https://github.com/jormartin77))
 - [Solution](https://github.com/chengyil/node-pattern/blob/099882478b13a420b662480a1cd9ba1aabac3dfc/chap3/src/timer.js) [[Test](https://github.com/chengyil/node-pattern/blob/099882478b13a420b662480a1cd9ba1aabac3dfc/chap3/test/timer.spec.js)] ([@chengyil](https://github.com/chengyil))
-
+- [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/blob/main/ch3/ticker) ([@dragons0458](https://github.com/Dragons0458))
 
 ### 3.3 A simple modification
 
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.3/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.3-ticker-mod.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/chengyil/node-pattern/blob/master/chap3/src/timer.js) [[Test](https://github.com/chengyil/node-pattern/blob/master/chap3/test/timer.spec.js)] ([@chengyil](https://github.com/chengyil))
+- [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/tree/main/ch3/a-simple-modification) ([@dragons0458](https://github.com/Dragons0458))
 
 ### 3.4 Playing with errors
 
@@ -56,6 +57,7 @@ No exercise in this chapter
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.4-ticker-error-mod.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/hshahsahebi/nodejs_design_patterns/tree/master/3/3-2-3-4-Ticker) ([@hshahsahebi](https://github.com/hshahsahebi))
 - [Solution](https://github.com/chengyil/node-pattern/blob/master/chap3/src/errorTimer.js) [[Test](https://github.com/chengyil/node-pattern/blob/master/chap3/test/errorTimer.spec.js)] ([@chengyil](https://github.com/chengyil))
+- [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/tree/main/ch3/playing-with-errors) ([@dragons0458](https://github.com/Dragons0458))
 
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
 
