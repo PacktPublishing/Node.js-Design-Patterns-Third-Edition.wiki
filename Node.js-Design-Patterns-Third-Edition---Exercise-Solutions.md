@@ -182,8 +182,7 @@ No solution yet, please submit yours :)
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.2) ([@davide-88](https://github.com/davide-88))
 
 ### Exercise 9.3 Warehouse item
-
-No solution yet, please submit yours :)
+- [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.3) ([@davide-88](https://github.com/davide-88))
 
 ### Exercise 9.4 Logging with Middleware
 
