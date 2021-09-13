@@ -70,7 +70,7 @@ No exercise in this chapter
 - [Solution](https://github.com/hshahsahebi/nodejs_design_patterns/tree/master/4/4-1-ConcatFiles) ([@hshahsahebi](https://github.com/hshahsahebi))
 - [Solution](https://github.com/chengyil/node-pattern/blob/master/chap4/src/concatFiles.js) [[Test](https://github.com/chengyil/node-pattern/blob/master/chap4/test/concatFiles.spec.js)] ([@chengyil](https://github.com/chengyil))
 - [Solution](https://github.com/bboydflo/nodejs-design-patterns-exercises/blob/main/04-asynchronous-control-flow-patterns-with-callbacks/4.1-concat-files.js) ([@bboydflo](https://github.com/bboydflo))
-- Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/04-Exercises/4.1-File_Concat/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
+- [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/04-Exercises/4.1-File_Concat/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 
 ### 4.2 List files recursively
 
