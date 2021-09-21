@@ -132,6 +132,7 @@ No exercise in this chapter
 ### 6.2 Stream data processing
 
 - [Solution](https://gist.github.com/lomm28/f7051da95a3b4d2262e0c7e2fdd12449) ([@lomm28](https://github.com/lomm28))
+- [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/06-Exercises/6.2-StreamDataProcessing/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 
 ### 6.3 File share over TCP
 
