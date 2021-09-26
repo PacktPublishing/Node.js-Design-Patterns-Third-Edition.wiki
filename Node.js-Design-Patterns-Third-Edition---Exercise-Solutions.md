@@ -33,7 +33,7 @@ No exercise in this chapter
 - [Solution](https://github.com/hshahsahebi/nodejs_design_patterns/tree/master/3/3-1-SimpleEvent) ([@hshahsahebi](https://github.com/hshahsahebi))
 - [Solution](https://github.com/jormartin77/NodeJSDesignPatterns/tree/master/CH03/3.1ASimpleEvent) ([@jormartin77](https://github.com/jormartin77))
 - [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/blob/main/ch3/a-simple-event/main.js) ([@dragons0458](https://github.com/Dragons0458))
-- [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/) ([@alvaro-escalante](https://github.com/alvaro-escalante/))
+- [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/tree/master/exercise_3.1) ([@alvaro-escalante](https://github.com/alvaro-escalante/))
 
 
 ### 3.2 Ticker
