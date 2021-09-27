@@ -151,6 +151,7 @@ No solution yet, please submit yours :)
 ### 7.1 Console color factory
 
 - [Solution](https://github.com/suduttablr/node-js-design-patterns-exercises/tree/main/7.1) ([@suduttablr](https://github.com/suduttablr))
+- [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/07-Exercises/7.1-ConsoleColor/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 
 ### 7.2 Request builder
 
