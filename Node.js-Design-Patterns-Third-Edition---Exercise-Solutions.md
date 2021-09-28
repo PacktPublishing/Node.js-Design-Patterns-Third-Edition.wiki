@@ -54,6 +54,7 @@ No exercise in this chapter
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.3-ticker-mod.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/chengyil/node-pattern/blob/master/chap3/src/timer.js) [[Test](https://github.com/chengyil/node-pattern/blob/master/chap3/test/timer.spec.js)] ([@chengyil](https://github.com/chengyil))
 - [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/tree/main/ch3/a-simple-modification) ([@dragons0458](https://github.com/Dragons0458))
+- [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/blob/master/exercise_3.3/) ([@alvaro-escalante](https://github.com/alvaro-escalante/))
 
 ### 3.4 Playing with errors
 
