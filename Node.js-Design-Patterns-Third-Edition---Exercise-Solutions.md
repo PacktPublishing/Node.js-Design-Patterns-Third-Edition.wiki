@@ -176,6 +176,7 @@ No solution yet, please submit yours :)
 ### 8.2 Timestamped logs
 
 - [Solution](https://gist.github.com/CedricSch/0c66dee0297df3bb61041570beda811d) ([@cedricsch](https://github.com/CedricSch))
+- [Solution] (https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/08-Exercises/8.2-TimestampedLogs/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 
 ### 8.3 Colored console output
 
