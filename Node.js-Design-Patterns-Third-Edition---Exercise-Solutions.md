@@ -64,6 +64,9 @@ No exercise in this chapter
 - [Solution](https://github.com/hshahsahebi/nodejs_design_patterns/tree/master/3/3-2-3-4-Ticker) ([@hshahsahebi](https://github.com/hshahsahebi))
 - [Solution](https://github.com/chengyil/node-pattern/blob/master/chap3/src/errorTimer.js) [[Test](https://github.com/chengyil/node-pattern/blob/master/chap3/test/errorTimer.spec.js)] ([@chengyil](https://github.com/chengyil))
 - [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/tree/main/ch3/playing-with-errors) ([@dragons0458](https://github.com/Dragons0458))
+- [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/tree/master/exercise_3.4) ([@alvaro-escalante](https://github.com/alvaro-escalante))
+
+
 
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
 
