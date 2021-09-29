@@ -180,6 +180,7 @@ No solution yet, please submit yours :)
 ### 8.3 Colored console output
 
 - [Solution](https://gist.github.com/CedricSch/58a595aab5108969da0f67fe42572341) ([@cedricsch](https://github.com/CedricSch))
+- [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/08-Exercises/8.3-ColoredConsole/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 
 ### 8.4 Virtual filesystem
 
