@@ -210,8 +210,7 @@ No solution yet, please submit yours :)
 
 ### Exercise 9.5 Queues with iterators
 
-No solution yet, please submit yours :)
-
+- [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.5-QueuesIterators/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 
 ## Chapter 10: Universal JavaScript for Web Applications
 
