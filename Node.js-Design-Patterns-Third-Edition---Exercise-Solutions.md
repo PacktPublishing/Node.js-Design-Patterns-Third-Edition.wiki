@@ -197,6 +197,7 @@ No solution yet, please submit yours :)
 ### Exercise 9.1 Logging with Strategy
 - [Solution](https://gist.github.com/nebarf/ccfd71cadd5545284b1f344109602e8f) ([@nebarf](https://github.com/nebarf))
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.1) ([@davide-88](https://github.com/davide-88))
+- [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.1-LoggingStrategy/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 
 ### Exercise 9.2 Logging with Template
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.2) ([@davide-88](https://github.com/davide-88))
