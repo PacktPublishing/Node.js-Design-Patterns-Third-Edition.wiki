@@ -201,6 +201,7 @@ No solution yet, please submit yours :)
 
 ### Exercise 9.2 Logging with Template
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.2) ([@davide-88](https://github.com/davide-88))
+- [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.2-LoggingTemplate/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 
 ### Exercise 9.3 Warehouse item
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.3) ([@davide-88](https://github.com/davide-88))
