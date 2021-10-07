@@ -135,6 +135,8 @@ No exercise in this chapter
 
 - [Solution](https://github.com/ahmdsolmn/Node-js-design-patterns/blob/main/exercises/6-streams/1-compression-comparison.js) ([@ahmdsolmn](<https://github.com/ahmdsolmn>))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/06-Exercises/6.1-DataCompressionEfficiency/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
+- [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/blob/main/6/6.1/data-compression-efficiency.js) ([@hosseinnedaee](https://github.com/hosseinnedaee))
+
 
 ### 6.2 Stream data processing
 
