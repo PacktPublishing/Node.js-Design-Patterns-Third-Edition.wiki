@@ -221,11 +221,11 @@ No solution yet, please submit yours :)
 
 ### 10.1 A matter of style
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/tree/main/10-Exercises/10.1-3-LibraryApp)([@CurtisSlone](https://github.com/CurtisSlone))
 
 ### 10.2 Proper data management
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/tree/main/10-Exercises/10.1-3-LibraryApp)([@CurtisSlone](https://github.com/CurtisSlone))
 
 ### 10.3 Pagination and search
 
