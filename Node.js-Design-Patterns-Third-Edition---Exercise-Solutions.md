@@ -240,7 +240,7 @@ No solution yet, please submit yours :)
 
 ### 11.1 Proxy with pre-initialization queues
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/11-Exercises/11.1-ProxyInitialization/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 
 ### 11.2 Batching and caching with callbacks
 
