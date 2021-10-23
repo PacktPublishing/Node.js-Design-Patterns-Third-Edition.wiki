@@ -34,6 +34,7 @@ No exercise in this chapter
 - [Solution](https://github.com/jormartin77/NodeJSDesignPatterns/tree/master/CH03/3.1ASimpleEvent) ([@jormartin77](https://github.com/jormartin77))
 - [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/blob/main/ch3/a-simple-event/main.js) ([@dragons0458](https://github.com/Dragons0458))
 - [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/tree/master/exercise_3.1) ([@alvaro-escalante](https://github.com/alvaro-escalante/))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.1) ([@levanchien](https://github.com/levanchien/))
 
 
 ### 3.2 Ticker
@@ -46,6 +47,7 @@ No exercise in this chapter
 - [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/blob/main/ch3/ticker) ([@dragons0458](https://github.com/Dragons0458))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/03-Exercises/3.2-Ticker/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/tree/master/exercise_3.2) ([@alvaro-escalante](https://github.com/alvaro-escalante/))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.2) ([@levanchien](https://github.com/levanchien/))
 
 
 ### 3.3 A simple modification
@@ -55,6 +57,7 @@ No exercise in this chapter
 - [Solution](https://github.com/chengyil/node-pattern/blob/master/chap3/src/timer.js) [[Test](https://github.com/chengyil/node-pattern/blob/master/chap3/test/timer.spec.js)] ([@chengyil](https://github.com/chengyil))
 - [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/tree/main/ch3/a-simple-modification) ([@dragons0458](https://github.com/Dragons0458))
 - [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/blob/master/exercise_3.3/) ([@alvaro-escalante](https://github.com/alvaro-escalante/))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.3) ([@levanchien](https://github.com/levanchien/))
 
 ### 3.4 Playing with errors
 
@@ -65,7 +68,7 @@ No exercise in this chapter
 - [Solution](https://github.com/chengyil/node-pattern/blob/master/chap3/src/errorTimer.js) [[Test](https://github.com/chengyil/node-pattern/blob/master/chap3/test/errorTimer.spec.js)] ([@chengyil](https://github.com/chengyil))
 - [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/tree/main/ch3/playing-with-errors) ([@dragons0458](https://github.com/Dragons0458))
 - [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/tree/master/exercise_3.4) ([@alvaro-escalante](https://github.com/alvaro-escalante))
-
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.4) ([@levanchien](https://github.com/levanchien/))
 
 
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
