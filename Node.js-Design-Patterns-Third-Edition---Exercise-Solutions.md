@@ -81,7 +81,7 @@ No exercise in this chapter
 - [Solution](https://github.com/chengyil/node-pattern/blob/master/chap4/src/concatFiles.js) [[Test](https://github.com/chengyil/node-pattern/blob/master/chap4/test/concatFiles.spec.js)] ([@chengyil](https://github.com/chengyil))
 - [Solution](https://github.com/bboydflo/nodejs-design-patterns-exercises/blob/main/04-asynchronous-control-flow-patterns-with-callbacks/4.1-concat-files.js) ([@bboydflo](https://github.com/bboydflo))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/04-Exercises/4.1-File_Concat/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
-- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-04/4.1)([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-04/4.1) ([@levanchien](https://github.com/levanchien))
 
 ### 4.2 List files recursively
 
@@ -92,7 +92,7 @@ No exercise in this chapter
 - [Solution](https://github.com/bboydflo/nodejs-design-patterns-exercises/blob/main/04-asynchronous-control-flow-patterns-with-callbacks/4.2-list-nested-files.js) ([@bboydflo](https://github.com/bboydflo))
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/tree/main/4/4.2) ([@hosseinnedaee](https://github.com/hosseinnedaee))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/04-Exercises/4.2-RecursiveList/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
-- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-04/4.2)([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-04/4.2) ([@levanchien](https://github.com/levanchien))
 
 ### 4.3 Recursive find
 
@@ -104,7 +104,7 @@ No exercise in this chapter
 - [Solution](https://github.com/bboydflo/nodejs-design-patterns-exercises/blob/main/04-asynchronous-control-flow-patterns-with-callbacks/4.3-recursive-find.js) ([@bboydflo](https://github.com/bboydflo))
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/tree/main/4/4.3) ([@hosseinnedaee](https://github.com/hosseinnedaee))
 - [Solution](https://github.com/jurajmajerik/node-js-design-patterns-exercises/blob/main/4/4.3/app.js) ([@jurajmajerik](https://github.com/jurajmajerik))
-- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-04/4.3)([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-04/4.3) ([@levanchien](https://github.com/levanchien))
 
 ## Chapter 5: Asynchronous Control Flow Patterns with Promises and Async/Await
 
@@ -113,6 +113,7 @@ No exercise in this chapter
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/5/5.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://github.com/Jack-Barry/Node.js-Design-Patterns-Third-Edition/blob/chapters/5/05-asynchronous-control-flow-patterns-with-promises-and-async-await/eoc-exercises/5_1_promise_all.js) ([@Jack-Barry](https://github.com/Jack-Barry))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/05-Exercises/5.1-Dissecting/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.1) ([@levanchien](https://github.com/levanchien))
 
 ### 5.2 TaskQueue with promises
 
