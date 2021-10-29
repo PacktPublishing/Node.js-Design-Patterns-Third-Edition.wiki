@@ -126,7 +126,7 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/stuartambient/ab33f27380381709cf9a67a31fa32d97) ([@stuartambient](https://github.com/stuartambient))
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/blob/main/5/5.3/TaskQueuePC.js) ([@hosseinnedaee](https://github.com/hosseinnedaee))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/05-Exercises/5.3-producerconsumer/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
-
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.3) ([@levanchien](https://github.com/levanchien))
 
 ### 5.4 An asynchronous `map()`
 
