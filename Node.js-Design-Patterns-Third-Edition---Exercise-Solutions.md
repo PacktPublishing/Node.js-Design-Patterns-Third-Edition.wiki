@@ -134,7 +134,7 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/stuartambient/24641833137b50e653a451cbca2c13d2) ([@stuartambient](https://github.com/stuartambient))
 - [Solution](https://gist.github.com/nebarf/24396cfb175631185418d11cbee83576) ([@nebarf](https://github.com/nebarf))
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/blob/main/5/5.4/index.js) ([@hosseinnedaee](https://github.com/hosseinnedaee))
-
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.4) ([@levanchien](https://github.com/levanchien))
 
 ## Chapter 6: Coding with Streams
 
