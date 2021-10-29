@@ -119,6 +119,7 @@ No exercise in this chapter
 
 - [Solution](https://github.com/Jack-Barry/Node.js-Design-Patterns-Third-Edition/blob/chapters/5/05-asynchronous-control-flow-patterns-with-promises-and-async-await/eoc-exercises/5_2_TaskQueue_async_await.js) ([@Jack-Barry](https://github.com/Jack-Barry))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/05-Exercises/5.2-TaskQueues/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.2) ([@levanchien](https://github.com/levanchien))
 
 ### 5.3 Producer-consumer with promises
 
