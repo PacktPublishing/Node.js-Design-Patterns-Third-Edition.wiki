@@ -151,6 +151,7 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/lomm28/f7051da95a3b4d2262e0c7e2fdd12449) ([@lomm28](https://github.com/lomm28))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/06-Exercises/6.2-StreamDataProcessing/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/blob/main/6/6.2/stream-data-processing.js) ([@hosseinnedaee](https://github.com/hosseinnedaee))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-06/6.2) ([@levanchien](https://github.com/levanchien))
 
 ### 6.3 File share over TCP
 
