@@ -156,6 +156,7 @@ No exercise in this chapter
 ### 6.3 File share over TCP
 
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/tree/main/06-Exercises/6.3-FileShare)([@CurtisSlone](https://github.com/CurtisSlone))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-06/6.3) ([@levanchien](https://github.com/levanchien))
 
 ### 6.4 Animations with Readable streams
 
