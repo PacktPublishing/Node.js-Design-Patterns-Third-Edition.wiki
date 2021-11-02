@@ -160,7 +160,7 @@ No exercise in this chapter
 ### 6.4 Animations with Readable streams
 
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/blob/main/6/6.4/animations-with-readable-streams.js) ([@hosseinnedaee](https://github.com/hosseinnedaee))
-
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-06/6.4) ([@levanchien](https://github.com/levanchien))
 
 ## Chapter 7: Creational Design Patterns
 
