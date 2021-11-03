@@ -181,6 +181,7 @@ No exercise in this chapter
 
 - [Solution](https://gist.github.com/CedricSch/f822e7b235e548637e570c88fd6471d2) ([@cedricsch](https://github.com/CedricSch))
 - [Solution](https://gist.github.com/nebarf/6a02686a7fa57f0460a7d0d4e3897685) ([@nebarf](https://github.com/nebarf))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-07/7.3-A-tamper-free-queue/queue.mjs) ([@levanchien](https://github.com/levanchien))
 
 ## Chapter 8: Structural Design Patterns
 
