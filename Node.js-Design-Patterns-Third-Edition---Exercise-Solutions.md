@@ -175,6 +175,7 @@ No exercise in this chapter
 
 - [Solution](https://github.com/suduttablr/node-js-design-patterns-exercises/tree/main/7.2) ([@suduttablr](https://github.com/suduttablr))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/07-Exercises/7.2-RequestBuilder/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-07/7.2-Request-builder) ([@levanchien](https://github.com/levanchien))
 
 ### 7.3 A tamper-free queue
 
