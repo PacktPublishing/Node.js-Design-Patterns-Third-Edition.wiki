@@ -169,6 +169,7 @@ No exercise in this chapter
 
 - [Solution](https://github.com/suduttablr/node-js-design-patterns-exercises/tree/main/7.1) ([@suduttablr](https://github.com/suduttablr))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/07-Exercises/7.1-ConsoleColor/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-07/7.1-Console-color-factor/index.mjs) ([@levanchien](https://github.com/levanchien))
 
 ### 7.2 Request builder
 
