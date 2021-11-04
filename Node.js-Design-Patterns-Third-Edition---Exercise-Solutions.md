@@ -188,6 +188,7 @@ No exercise in this chapter
 ### 8.1 HTTP client cache
 
 - [Solution](https://gist.github.com/CedricSch/6265bdce306f6367ec8d9ccbc2c0b7f5) ([@cedricsch](https://github.com/CedricSch))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.1-http-client-cache/axios-cache.js) ([@levanchien](https://github.com/levanchien))
 
 ### 8.2 Timestamped logs
 
