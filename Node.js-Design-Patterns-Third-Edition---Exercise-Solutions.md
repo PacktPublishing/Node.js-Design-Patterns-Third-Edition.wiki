@@ -194,6 +194,7 @@ No exercise in this chapter
 
 - [Solution](https://gist.github.com/CedricSch/0c66dee0297df3bb61041570beda811d) ([@cedricsch](https://github.com/CedricSch))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/08-Exercises/8.2-TimestampedLogs/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.2-timestamped-logs/timestamped-logs.js) ([@levanchien](https://github.com/levanchien))
 
 ### 8.3 Colored console output
 
