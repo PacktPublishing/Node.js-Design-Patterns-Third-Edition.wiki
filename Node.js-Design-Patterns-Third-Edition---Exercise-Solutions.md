@@ -210,6 +210,7 @@ No exercise in this chapter
 ### 8.5 The lazy buffer
 
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/08-structural-design-patterns/exercise_8.5) ([@davide-88](https://github.com/davide-88))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.5-lazy-buffer/index.js) ([@levanchien](https://github.com/levanchien))
 
 
 ## Chapter 9: Behavioral Design Patterns
