@@ -205,6 +205,7 @@ No exercise in this chapter
 ### 8.4 Virtual filesystem
 
 - [Solution](https://github.com/eslamelkholy/Nodejs-Design-Patterns-Virtual-File-System) ([@eslamelkholy](https://github.com/eslamelkholy))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.4-virtual-filesystem/virtual-filesystem.js) ([@levanchien](https://github.com/levanchien))
 
 ### 8.5 The lazy buffer
 
