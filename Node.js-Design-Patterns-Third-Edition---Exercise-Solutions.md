@@ -212,7 +212,6 @@ No exercise in this chapter
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/08-structural-design-patterns/exercise_8.5) ([@davide-88](https://github.com/davide-88))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.5-lazy-buffer/lazy-buffer.js) ([@levanchien](https://github.com/levanchien))
 
-
 ## Chapter 9: Behavioral Design Patterns
 
 ### Exercise 9.1 Logging with Strategy
@@ -228,6 +227,7 @@ No exercise in this chapter
 
 ### Exercise 9.3 Warehouse item
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.3) ([@davide-88](https://github.com/davide-88))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-09/9.3-warehouse-item) ([@levanchien](https://github.com/levanchien))
 
 ### Exercise 9.4 Logging with Middleware
 
