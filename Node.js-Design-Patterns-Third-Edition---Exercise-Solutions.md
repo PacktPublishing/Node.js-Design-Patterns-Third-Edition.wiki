@@ -219,10 +219,12 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/nebarf/ccfd71cadd5545284b1f344109602e8f) ([@nebarf](https://github.com/nebarf))
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.1) ([@davide-88](https://github.com/davide-88))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.1-LoggingStrategy/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-09/9.1-logging-with-strategy) ([@levanchien](https://github.com/levanchien))
 
 ### Exercise 9.2 Logging with Template
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.2) ([@davide-88](https://github.com/davide-88))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.2-LoggingTemplate/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-09/9.2-logging-with-template) ([@levanchien](https://github.com/levanchien))
 
 ### Exercise 9.3 Warehouse item
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.3) ([@davide-88](https://github.com/davide-88))
