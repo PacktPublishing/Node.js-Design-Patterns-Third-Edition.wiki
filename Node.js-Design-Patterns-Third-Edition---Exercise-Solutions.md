@@ -232,8 +232,6 @@ No exercise in this chapter
 ### Exercise 9.4 Logging with Middleware
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-09/9.4-logging-middleware/index.js) ([@levanchien](https://github.com/levanchien))
 
-No solution yet, please submit yours :)
-
 ### Exercise 9.5 Queues with iterators
 
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.5-QueuesIterators/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
