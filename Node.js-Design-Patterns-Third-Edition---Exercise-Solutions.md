@@ -235,6 +235,7 @@ No exercise in this chapter
 ### Exercise 9.5 Queues with iterators
 
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.5-QueuesIterators/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-09/9.5-queues-with-iterators/AsyncQueue.js) ([@levanchien](https://github.com/levanchien))
 
 ## Chapter 10: Universal JavaScript for Web Applications
 
