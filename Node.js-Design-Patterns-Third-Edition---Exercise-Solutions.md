@@ -230,6 +230,7 @@ No exercise in this chapter
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-09/9.3-warehouse-item) ([@levanchien](https://github.com/levanchien))
 
 ### Exercise 9.4 Logging with Middleware
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-09/9.4-logging-middleware/index.js) ([@levanchien](https://github.com/levanchien))
 
 No solution yet, please submit yours :)
 
