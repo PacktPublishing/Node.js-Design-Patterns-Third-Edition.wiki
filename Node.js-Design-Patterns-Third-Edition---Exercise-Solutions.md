@@ -264,7 +264,7 @@ No solution yet, please submit yours :)
 
 ### 11.2 Batching and caching with callbacks
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-11/11.2-batching-and-caching-callback) ([@levanchien](https://github.com/levanchien))
 
 ### 11.3 Deep async cancelable
 
