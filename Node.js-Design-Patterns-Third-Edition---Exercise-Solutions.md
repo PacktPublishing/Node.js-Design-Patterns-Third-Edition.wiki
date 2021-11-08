@@ -261,6 +261,7 @@ No solution yet, please submit yours :)
 ### 11.1 Proxy with pre-initialization queues
 
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/11-Exercises/11.1-ProxyInitialization/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-11/11.1-proxy-with-pre-init-queues/wrapper.js) ([@levanchien](https://github.com/levanchien))
 
 ### 11.2 Batching and caching with callbacks
 
