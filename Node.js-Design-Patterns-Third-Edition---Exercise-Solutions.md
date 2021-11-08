@@ -273,7 +273,7 @@ No solution yet, please submit yours :)
 
 ### 11.4 Compute farm
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-11/11.3-compute-farm) ([@levanchien](https://github.com/levanchien))
 
 
 ## Chapter 12: Scalability and Architectural Patterns
