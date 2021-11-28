@@ -114,12 +114,14 @@ No exercise in this chapter
 - [Solution](https://github.com/Jack-Barry/Node.js-Design-Patterns-Third-Edition/blob/chapters/5/05-asynchronous-control-flow-patterns-with-promises-and-async-await/eoc-exercises/5_1_promise_all.js) ([@Jack-Barry](https://github.com/Jack-Barry))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/05-Exercises/5.1-Dissecting/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.1) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/05-promises-async-patterns/5.1-promise-all.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 5.2 TaskQueue with promises
 
 - [Solution](https://github.com/Jack-Barry/Node.js-Design-Patterns-Third-Edition/blob/chapters/5/05-asynchronous-control-flow-patterns-with-promises-and-async-await/eoc-exercises/5_2_TaskQueue_async_await.js) ([@Jack-Barry](https://github.com/Jack-Barry))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/05-Exercises/5.2-TaskQueues/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.2) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/05-promises-async-patterns/5.2-taskqueue-promises.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 5.3 Producer-consumer with promises
 
@@ -127,6 +129,7 @@ No exercise in this chapter
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/blob/main/5/5.3/TaskQueuePC.js) ([@hosseinnedaee](https://github.com/hosseinnedaee))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/05-Exercises/5.3-producerconsumer/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.3) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/05-promises-async-patterns/5.3-producer-consumer.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 5.4 An asynchronous `map()`
 
@@ -135,6 +138,7 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/nebarf/24396cfb175631185418d11cbee83576) ([@nebarf](https://github.com/nebarf))
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/blob/main/5/5.4/index.js) ([@hosseinnedaee](https://github.com/hosseinnedaee))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.4) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/05-promises-async-patterns/5.4-async-map.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ## Chapter 6: Coding with Streams
 
