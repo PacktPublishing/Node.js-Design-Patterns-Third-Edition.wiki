@@ -148,6 +148,7 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/06-Exercises/6.1-DataCompressionEfficiency/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/blob/main/6/6.1/data-compression-efficiency.js) ([@hosseinnedaee](https://github.com/hosseinnedaee))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-06/6.1) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/06-streams/6.1-data-compression-efficiency.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 
 ### 6.2 Stream data processing
@@ -156,11 +157,13 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/06-Exercises/6.2-StreamDataProcessing/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/blob/main/6/6.2/stream-data-processing.js) ([@hosseinnedaee](https://github.com/hosseinnedaee))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-06/6.2) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/tree/main/06-streams/6.2-stream-data-processing) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 6.3 File share over TCP
 
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/tree/main/06-Exercises/6.3-FileShare)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-06/6.3) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/tree/main/06-streams/6.3-file-share-over-tcp) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 6.4 Animations with Readable streams
 
