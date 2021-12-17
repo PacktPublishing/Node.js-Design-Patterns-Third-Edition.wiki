@@ -177,18 +177,21 @@ No exercise in this chapter
 - [Solution](https://github.com/suduttablr/node-js-design-patterns-exercises/tree/main/7.1) ([@suduttablr](https://github.com/suduttablr))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/07-Exercises/7.1-ConsoleColor/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-07/7.1-Console-color-factor/index.mjs) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/07-creational-dpatterns/7.1-console-color-factory.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 7.2 Request builder
 
 - [Solution](https://github.com/suduttablr/node-js-design-patterns-exercises/tree/main/7.2) ([@suduttablr](https://github.com/suduttablr))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/07-Exercises/7.2-RequestBuilder/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-07/7.2-Request-builder) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/07-creational-dpatterns/7.2-request-builder.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 7.3 A tamper-free queue
 
 - [Solution](https://gist.github.com/CedricSch/f822e7b235e548637e570c88fd6471d2) ([@cedricsch](https://github.com/CedricSch))
 - [Solution](https://gist.github.com/nebarf/6a02686a7fa57f0460a7d0d4e3897685) ([@nebarf](https://github.com/nebarf))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-07/7.3-A-tamper-free-queue/queue.mjs) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/07-creational-dpatterns/7.3-tamper-free-queue.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ## Chapter 8: Structural Design Patterns
 
@@ -196,28 +199,33 @@ No exercise in this chapter
 
 - [Solution](https://gist.github.com/CedricSch/6265bdce306f6367ec8d9ccbc2c0b7f5) ([@cedricsch](https://github.com/CedricSch))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.1-http-client-cache/axios-cache.js) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/08-structural-dpatterns/8.1-http-client-cache.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 8.2 Timestamped logs
 
 - [Solution](https://gist.github.com/CedricSch/0c66dee0297df3bb61041570beda811d) ([@cedricsch](https://github.com/CedricSch))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/08-Exercises/8.2-TimestampedLogs/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.2-timestamped-logs/timestamped-logs.js) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/08-structural-dpatterns/8.2-timestamped-logs.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 8.3 Colored console output
 
 - [Solution](https://gist.github.com/CedricSch/58a595aab5108969da0f67fe42572341) ([@cedricsch](https://github.com/CedricSch))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/08-Exercises/8.3-ColoredConsole/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.3-colored-console-output/colored-console-output.js) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/08-structural-dpatterns/8.3-colored-console-output.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 8.4 Virtual filesystem
 
 - [Solution](https://github.com/eslamelkholy/Nodejs-Design-Patterns-Virtual-File-System) ([@eslamelkholy](https://github.com/eslamelkholy))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.4-virtual-filesystem/virtual-filesystem.js) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/08-structural-dpatterns/8.4-virtual-filesystem.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 8.5 The lazy buffer
 
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/08-structural-design-patterns/exercise_8.5) ([@davide-88](https://github.com/davide-88))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.5-lazy-buffer/lazy-buffer.js) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/08-structural-dpatterns/8.5-lazy-buffer.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ## Chapter 9: Behavioral Design Patterns
 
