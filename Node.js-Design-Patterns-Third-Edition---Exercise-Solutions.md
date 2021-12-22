@@ -234,23 +234,28 @@ No exercise in this chapter
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.1) ([@davide-88](https://github.com/davide-88))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.1-LoggingStrategy/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-09/9.1-logging-with-strategy) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/09-behavioral-dpatterns/9.1-strategy-logging.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### Exercise 9.2 Logging with Template
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.2) ([@davide-88](https://github.com/davide-88))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.2-LoggingTemplate/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-09/9.2-logging-with-template) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/09-behavioral-dpatterns/9.2-template-logging.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### Exercise 9.3 Warehouse item
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.3) ([@davide-88](https://github.com/davide-88))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-09/9.3-warehouse-item) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/09-behavioral-dpatterns/9.3-warehouse-item.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### Exercise 9.4 Logging with Middleware
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-09/9.4-logging-middleware/index.js) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/09-behavioral-dpatterns/9.4-middleware-logging.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### Exercise 9.5 Queues with iterators
 
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.5-QueuesIterators/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-09/9.5-queues-with-iterators/AsyncQueue.js) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/09-behavioral-dpatterns/9.5-iterator-queues.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ## Chapter 10: Universal JavaScript for Web Applications
 
