@@ -282,10 +282,12 @@ No solution yet, please submit yours :)
 
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/11-Exercises/11.1-ProxyInitialization/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-11/11.1-proxy-with-pre-init-queues/wrapper.js) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/11-advanced-recipes/11.1-pre-init-proxy.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 11.2 Batching and caching with callbacks
 
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-11/11.2-batching-and-caching-callback) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/tree/main/11-advanced-recipes/11.2-batching-catching-cb) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 11.3 Deep async cancelable
 
