@@ -291,7 +291,7 @@ No solution yet, please submit yours :)
 
 ### 11.3 Deep async cancelable
 
-- [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/tree/main/11-advanced-recipes/11.3-deep-async-cancelable) ([@kasymbayaman](https://github.com/kasymbayaman))
+No solution yet, please submit yours :)
 
 ### 11.4 Compute farm
 
