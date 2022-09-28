@@ -71,6 +71,7 @@ No exercise in this chapter
 - [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/tree/main/ch3/playing-with-errors) ([@dragons0458](https://github.com/Dragons0458))
 - [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/tree/master/exercise_3.4) ([@alvaro-escalante](https://github.com/alvaro-escalante))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.4) ([@levanchien](https://github.com/levanchien/))
+- [Solution](https://gist.github.com/r2abreu/65f2482f3416b1c6ae79411c5d45bd3a) ([@r2abreu](https://github.com/r2abreu))
 
 
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
