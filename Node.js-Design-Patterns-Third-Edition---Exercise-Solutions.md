@@ -48,6 +48,7 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/03-Exercises/3.2-Ticker/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/tree/master/exercise_3.2) ([@alvaro-escalante](https://github.com/alvaro-escalante/))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.2) ([@levanchien](https://github.com/levanchien/))
+- [Solution](https://gist.github.com/r2abreu/f85ede2d88aaee1f9e8b7911a502ad02) ([@r2abreu](https://github.com/r2abreu))
 
 
 ### 3.3 A simple modification
