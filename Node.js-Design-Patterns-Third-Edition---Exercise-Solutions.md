@@ -153,7 +153,7 @@ No exercise in this chapter
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/blob/main/6/6.1/data-compression-efficiency.js) ([@hosseinnedaee](https://github.com/hosseinnedaee))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-06/6.1) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/06-streams/6.1-data-compression-efficiency.js) ([@kasymbayaman](https://github.com/kasymbayaman))
-
+- [Solution](https://github.com/factordog/node-js-exercises/blob/main/06-streams/data-compression/index.ts) ([@factordog](https://github.com/factordog))
 
 ### 6.2 Stream data processing
 
