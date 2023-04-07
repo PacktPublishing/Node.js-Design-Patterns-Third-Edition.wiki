@@ -158,6 +158,7 @@ No exercise in this chapter
 
 ### 6.2 Stream data processing
 
+- [Solution](https://github.com/gabrielpalomino/Nodejs-design-patterns/tree/main/chapter6/6.2) ([@gabrielpalomino](https://github.com/gabrielpalomino))
 - [Solution](https://gist.github.com/lomm28/f7051da95a3b4d2262e0c7e2fdd12449) ([@lomm28](https://github.com/lomm28))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/06-Exercises/6.2-StreamDataProcessing/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/blob/main/6/6.2/stream-data-processing.js) ([@hosseinnedaee](https://github.com/hosseinnedaee))
