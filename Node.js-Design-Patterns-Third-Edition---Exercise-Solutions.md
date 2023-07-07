@@ -50,6 +50,7 @@ No exercise in this chapter
 - [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/tree/master/exercise_3.2) ([@alvaro-escalante](https://github.com/alvaro-escalante/))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.2) ([@levanchien](https://github.com/levanchien/))
 - [Solution](https://gist.github.com/r2abreu/f85ede2d88aaee1f9e8b7911a502ad02) ([@r2abreu](https://github.com/r2abreu))
+- [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/925df59859691f5eaa475263e8381343e90b74d7) ([@odoldotol](https://github.com/odoldotol/))
 
 
 ### 3.3 A simple modification
@@ -61,6 +62,7 @@ No exercise in this chapter
 - [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/blob/master/exercise_3.3/) ([@alvaro-escalante](https://github.com/alvaro-escalante/))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.3) ([@levanchien](https://github.com/levanchien/))
 - [Solution](https://gist.github.com/r2abreu/18f063f5fe98a96759dd8c3d860af4f5) ([@r2abreu](https://github.com/r2abreu))
+- [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/e9e0ca248d64292faaf180e68664e6b68afdf5b2) ([@odoldotol](https://github.com/odoldotol/))
 
 ### 3.4 Playing with errors
 
@@ -73,6 +75,7 @@ No exercise in this chapter
 - [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/tree/master/exercise_3.4) ([@alvaro-escalante](https://github.com/alvaro-escalante))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.4) ([@levanchien](https://github.com/levanchien/))
 - [Solution](https://gist.github.com/r2abreu/65f2482f3416b1c6ae79411c5d45bd3a) ([@r2abreu](https://github.com/r2abreu))
+- [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/9f4c5d337e48af6692c11291dc8aaae72d800ff5/03-callbacks-and-events/ticker.mjs) ([@odoldotol](https://github.com/odoldotol/))
 
 
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
@@ -86,6 +89,7 @@ No exercise in this chapter
 - [Solution](https://github.com/bboydflo/nodejs-design-patterns-exercises/blob/main/04-asynchronous-control-flow-patterns-with-callbacks/4.1-concat-files.js) ([@bboydflo](https://github.com/bboydflo))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/04-Exercises/4.1-File_Concat/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-04/4.1) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/master/04-asynchronous-control-flow-patterns-with-callbacks/concatFiles.mjs) ([@odoldotol](https://github.com/odoldotol/))
 
 ### 4.2 List files recursively
 
@@ -119,6 +123,7 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/05-Exercises/5.1-Dissecting/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.1) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/05-promises-async-patterns/5.1-promise-all.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/master/05-asynchronous-control-flow-patterns-with-promises-and-async-await/promise.all.mjs) ([@odoldotol](https://github.com/odoldotol/))
 
 ### 5.2 TaskQueue with promises
 
