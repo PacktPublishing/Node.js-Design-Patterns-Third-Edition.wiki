@@ -35,7 +35,7 @@ No exercise in this chapter
 - [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/blob/main/ch3/a-simple-event/main.js) ([@dragons0458](https://github.com/Dragons0458))
 - [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/tree/master/exercise_3.1) ([@alvaro-escalante](https://github.com/alvaro-escalante/))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.1) ([@levanchien](https://github.com/levanchien/))
-- [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/master/03-callbacks-and-events/10-eventemitter-extend/index.js) ([@odoldotol](https://github.com/odoldotol/))
+- [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/f71fe5f6559819a9d880a188263a089d95456982) ([@odoldotol](https://github.com/odoldotol/))
 
 
 ### 3.2 Ticker
