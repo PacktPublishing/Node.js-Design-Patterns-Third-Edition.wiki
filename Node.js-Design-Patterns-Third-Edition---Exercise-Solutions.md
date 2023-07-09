@@ -101,6 +101,7 @@ No exercise in this chapter
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/tree/main/4/4.2) ([@hosseinnedaee](https://github.com/hosseinnedaee))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/04-Exercises/4.2-RecursiveList/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-04/4.2) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/master/04-asynchronous-control-flow-patterns-with-callbacks/listNestedFiles.mjs) ([@odoldotol](https://github.com/odoldotol/))
 
 ### 4.3 Recursive find
 
