@@ -114,6 +114,7 @@ No exercise in this chapter
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/tree/main/4/4.3) ([@hosseinnedaee](https://github.com/hosseinnedaee))
 - [Solution](https://github.com/jurajmajerik/node-js-design-patterns-exercises/blob/main/4/4.3/app.js) ([@jurajmajerik](https://github.com/jurajmajerik))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-04/4.3) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/master/04-asynchronous-control-flow-patterns-with-callbacks/recursiveFind.mjs) ([@odoldotol](https://github.com/odoldotol/))
 
 ## Chapter 5: Asynchronous Control Flow Patterns with Promises and Async/Await
 
