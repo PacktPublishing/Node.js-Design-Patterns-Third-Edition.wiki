@@ -133,6 +133,7 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/05-Exercises/5.2-TaskQueues/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.2) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/05-promises-async-patterns/5.2-taskqueue-promises.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/cb68e736d2eaf7708781aa2f2d84f963cecf7ef2) ([@odoldotol](https://github.com/odoldotol/))
 
 ### 5.3 Producer-consumer with promises
 
