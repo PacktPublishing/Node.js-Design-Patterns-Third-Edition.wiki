@@ -142,6 +142,7 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/05-Exercises/5.3-producerconsumer/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.3) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/05-promises-async-patterns/5.3-producer-consumer.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/37b58db27fea70c6ba3508102e192fac7057e58e) ([@odoldotol](https://github.com/odoldotol/))
 
 ### 5.4 An asynchronous `map()`
 
