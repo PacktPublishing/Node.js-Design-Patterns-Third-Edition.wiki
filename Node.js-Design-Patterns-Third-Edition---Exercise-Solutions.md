@@ -153,6 +153,7 @@ No exercise in this chapter
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.4) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/05-promises-async-patterns/5.4-async-map.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/sabry-awad97/node-js-design-patterns-exercises/blob/main/chapter%205/5.4%20An%20asynchronous%20map().ts) ([@sabry-awad97](https://github.com/sabry-awad97))
+- [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/master/05-asynchronous-control-flow-patterns-with-promises-and-async-await/mapAsync.mjs) ([@odoldotol](https://github.com/odoldotol/))
 
 ## Chapter 6: Coding with Streams
 
