@@ -76,6 +76,7 @@ No exercise in this chapter
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.4) ([@levanchien](https://github.com/levanchien/))
 - [Solution](https://gist.github.com/r2abreu/65f2482f3416b1c6ae79411c5d45bd3a) ([@r2abreu](https://github.com/r2abreu))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/9f4c5d337e48af6692c11291dc8aaae72d800ff5/03-callbacks-and-events/ticker.mjs) ([@odoldotol](https://github.com/odoldotol/))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter3-callbacks/3.4/index.js) ([@ignatij](https://github.com/ignatij))
 
 
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
