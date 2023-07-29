@@ -103,6 +103,7 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/04-Exercises/4.2-RecursiveList/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-04/4.2) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/master/04-asynchronous-control-flow-patterns-with-callbacks/listNestedFiles.mjs) ([@odoldotol](https://github.com/odoldotol/))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter4-async-control-flow/4.2/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### 4.3 Recursive find
 
@@ -116,6 +117,7 @@ No exercise in this chapter
 - [Solution](https://github.com/jurajmajerik/node-js-design-patterns-exercises/blob/main/4/4.3/app.js) ([@jurajmajerik](https://github.com/jurajmajerik))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-04/4.3) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/master/04-asynchronous-control-flow-patterns-with-callbacks/recursiveFind.mjs) ([@odoldotol](https://github.com/odoldotol/))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter4-async-control-flow/4.3/index.js) ([@ignatij](https://github.com/ignatij))
 
 ## Chapter 5: Asynchronous Control Flow Patterns with Promises and Async/Await
 
@@ -127,6 +129,7 @@ No exercise in this chapter
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.1) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/05-promises-async-patterns/5.1-promise-all.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/master/05-asynchronous-control-flow-patterns-with-promises-and-async-await/promise.all.mjs) ([@odoldotol](https://github.com/odoldotol/))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter5-async-control-patterns/5.1/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### 5.2 TaskQueue with promises
 
@@ -135,6 +138,7 @@ No exercise in this chapter
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.2) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/05-promises-async-patterns/5.2-taskqueue-promises.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/cb68e736d2eaf7708781aa2f2d84f963cecf7ef2) ([@odoldotol](https://github.com/odoldotol/))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter5-async-control-patterns/5.2/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### 5.3 Producer-consumer with promises
 
@@ -144,6 +148,7 @@ No exercise in this chapter
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-05/5.3) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/05-promises-async-patterns/5.3-producer-consumer.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/37b58db27fea70c6ba3508102e192fac7057e58e) ([@odoldotol](https://github.com/odoldotol/))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter5-async-control-patterns/5.3/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### 5.4 An asynchronous `map()`
 
@@ -155,6 +160,7 @@ No exercise in this chapter
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/05-promises-async-patterns/5.4-async-map.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/sabry-awad97/node-js-design-patterns-exercises/blob/main/chapter%205/5.4%20An%20asynchronous%20map().ts) ([@sabry-awad97](https://github.com/sabry-awad97))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/master/05-asynchronous-control-flow-patterns-with-promises-and-async-await/mapAsync.mjs) ([@odoldotol](https://github.com/odoldotol/))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter5-async-control-patterns/5.4/second-solution.js) ([@ignatij](https://github.com/ignatij))
 
 ## Chapter 6: Coding with Streams
 
