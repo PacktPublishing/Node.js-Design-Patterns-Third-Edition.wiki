@@ -176,7 +176,7 @@ No exercise in this chapter
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercieses/tree/main/streams/6.1/index.js) ([@sabashavidze](https://github.com/shavidze))
 
 ### 6.2 Stream data processing
-
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercieses/tree/main/streams/6.2) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/gabrielpalomino/Nodejs-design-patterns/tree/main/chapter6/6.2) ([@gabrielpalomino](https://github.com/gabrielpalomino))
 - [Solution](https://gist.github.com/lomm28/f7051da95a3b4d2262e0c7e2fdd12449) ([@lomm28](https://github.com/lomm28))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/06-Exercises/6.2-StreamDataProcessing/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
@@ -184,6 +184,7 @@ No exercise in this chapter
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-06/6.2) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/tree/main/06-streams/6.2-stream-data-processing) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/factordog/node-js-exercises/blob/main/06-streams/stream-data-processing/index.ts) ([@factordog](https://github.com/factordog))
+
 
 ### 6.3 File share over TCP
 
