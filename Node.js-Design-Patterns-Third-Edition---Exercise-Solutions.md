@@ -82,7 +82,7 @@ No exercise in this chapter
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
 
 ### 4.1 File concatenation
-
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/async-callbacks/4.1-file-concatenation) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/04-callback-patterns/4.1-file-concat.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/hshahsahebi/nodejs_design_patterns/tree/master/4/4-1-ConcatFiles) ([@hshahsahebi](https://github.com/hshahsahebi))
@@ -93,7 +93,7 @@ No exercise in this chapter
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/master/04-asynchronous-control-flow-patterns-with-callbacks/concatFiles.mjs) ([@odoldotol](https://github.com/odoldotol/))
 
 ### 4.2 List files recursively
-
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/async-callbacks/4.2-list-files-recursively) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.2/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://github.com/MattLongCode/katas/blob/master/node-design-pattern-solutions/chapters/4/4.2_list_files_recursively/listNestedFiles.js) ([@MattLongCode](https://github.com/MattLongCode))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/04-callback-patterns/4.2-list-files-recursively.js) ([@kasymbayaman](https://github.com/kasymbayaman))
@@ -106,7 +106,7 @@ No exercise in this chapter
 - [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter4-async-control-flow/4.2/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### 4.3 Recursive find
-
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/async-callbacks/4.3-recursive-find)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.3/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://gist.github.com/stuartambient/b96fcb65d58e2916cad6f84ab380337c) ([@stuartambient](https://github.com/stuartambient))
 - [Solution](https://github.com/Jack-Barry/Node.js-Design-Patterns-Third-Edition/blob/chapters/4/04-asynchronous-control-flow-patterns-with-callbacks/eoc-exercises/4_3_recursive_find.js) ([@Jack-Barry](https://github.com/Jack-Barry))
