@@ -200,21 +200,21 @@ No exercise in this chapter
 ## Chapter 7: Creational Design Patterns
 
 ### 7.1 Console color factory
-
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/creational-design-patterns/7.1-console-color-factory)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/suduttablr/node-js-design-patterns-exercises/tree/main/7.1) ([@suduttablr](https://github.com/suduttablr))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/07-Exercises/7.1-ConsoleColor/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-07/7.1-Console-color-factor/index.mjs) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/07-creational-dpatterns/7.1-console-color-factory.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 7.2 Request builder
-
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/creational-design-patterns/7.2-request-builder)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/suduttablr/node-js-design-patterns-exercises/tree/main/7.2) ([@suduttablr](https://github.com/suduttablr))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/07-Exercises/7.2-RequestBuilder/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-07/7.2-Request-builder) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/07-creational-dpatterns/7.2-request-builder.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 7.3 A tamper-free queue
-
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/creational-design-patterns/7.3-tamper-free-queue)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://gist.github.com/CedricSch/f822e7b235e548637e570c88fd6471d2) ([@cedricsch](https://github.com/CedricSch))
 - [Solution](https://gist.github.com/nebarf/6a02686a7fa57f0460a7d0d4e3897685) ([@nebarf](https://github.com/nebarf))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-07/7.3-A-tamper-free-queue/queue.mjs) ([@levanchien](https://github.com/levanchien))
