@@ -223,13 +223,13 @@ No exercise in this chapter
 ## Chapter 8: Structural Design Patterns
 
 ### 8.1 HTTP client cache
-
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/structural-design-patterns/8.1-http-client-cache)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://gist.github.com/CedricSch/6265bdce306f6367ec8d9ccbc2c0b7f5) ([@cedricsch](https://github.com/CedricSch))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.1-http-client-cache/axios-cache.js) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/08-structural-dpatterns/8.1-http-client-cache.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 8.2 Timestamped logs
-
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/structural-design-patterns/8.2-timestamped-logs)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://gist.github.com/CedricSch/0c66dee0297df3bb61041570beda811d) ([@cedricsch](https://github.com/CedricSch))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/08-Exercises/8.2-TimestampedLogs/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.2-timestamped-logs/timestamped-logs.js) ([@levanchien](https://github.com/levanchien))
@@ -243,13 +243,13 @@ No exercise in this chapter
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/08-structural-dpatterns/8.3-colored-console-output.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 8.4 Virtual filesystem
-
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/structural-design-patterns/8.4-virtual-filesystem)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/eslamelkholy/Nodejs-Design-Patterns-Virtual-File-System) ([@eslamelkholy](https://github.com/eslamelkholy))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.4-virtual-filesystem/virtual-filesystem.js) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/08-structural-dpatterns/8.4-virtual-filesystem.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### 8.5 The lazy buffer
-
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/structural-design-patterns/8.5-lazy-buffer)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/08-structural-design-patterns/exercise_8.5) ([@davide-88](https://github.com/davide-88))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.5-lazy-buffer/lazy-buffer.js) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/08-structural-dpatterns/8.5-lazy-buffer.js) ([@kasymbayaman](https://github.com/kasymbayaman))
