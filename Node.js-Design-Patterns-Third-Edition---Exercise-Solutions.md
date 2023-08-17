@@ -257,6 +257,7 @@ No exercise in this chapter
 ## Chapter 9: Behavioral Design Patterns
 
 ### Exercise 9.1 Logging with Strategy
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/behavioral-design-patterns/9.1-logging-with-strategy)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://gist.github.com/nebarf/ccfd71cadd5545284b1f344109602e8f) ([@nebarf](https://github.com/nebarf))
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.1) ([@davide-88](https://github.com/davide-88))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.1-LoggingStrategy/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
@@ -264,17 +265,20 @@ No exercise in this chapter
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/09-behavioral-dpatterns/9.1-strategy-logging.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### Exercise 9.2 Logging with Template
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/behavioral-design-patterns/9.2logging-with-template)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.2) ([@davide-88](https://github.com/davide-88))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.2-LoggingTemplate/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-09/9.2-logging-with-template) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/09-behavioral-dpatterns/9.2-template-logging.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### Exercise 9.3 Warehouse item
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/behavioral-design-patterns/9.3-warehouse-item)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.3) ([@davide-88](https://github.com/davide-88))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-09/9.3-warehouse-item) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/09-behavioral-dpatterns/9.3-warehouse-item.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
 ### Exercise 9.4 Logging with Middleware
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/behavioral-design-patterns/9.4-logging-with-middleware)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-09/9.4-logging-middleware/index.js) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/09-behavioral-dpatterns/9.4-middleware-logging.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 
