@@ -348,7 +348,7 @@ No solution yet, please submit yours :)
 
 ### 13.1 History service with streams
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/messaging-and-integration-patterns/13.1-history-service-with-streams)([@sabashavidze](https://github.com/shavidze))
 
 ### 13.2 Multiroom chat
 
