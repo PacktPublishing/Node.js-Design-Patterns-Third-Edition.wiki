@@ -36,6 +36,7 @@ No exercise in this chapter
 - [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/tree/master/exercise_3.1) ([@alvaro-escalante](https://github.com/alvaro-escalante/))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.1) ([@levanchien](https://github.com/levanchien/))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/f71fe5f6559819a9d880a188263a089d95456982) ([@odoldotol](https://github.com/odoldotol/))
+- [Solution](https://gist.github.com/sgarmendia/566f3291a649d877cc258d8045f38b04) ([@sgarmendia](https://github.com/sgarmendia))
 
 
 ### 3.2 Ticker
@@ -51,7 +52,7 @@ No exercise in this chapter
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.2) ([@levanchien](https://github.com/levanchien/))
 - [Solution](https://gist.github.com/r2abreu/f85ede2d88aaee1f9e8b7911a502ad02) ([@r2abreu](https://github.com/r2abreu))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/925df59859691f5eaa475263e8381343e90b74d7) ([@odoldotol](https://github.com/odoldotol/))
-
+- [Solution](https://gist.github.com/sgarmendia/566f3291a649d877cc258d8045f38b04)
 
 ### 3.3 A simple modification
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/blob/main/callbacks/3.3-simple-modification/index.js) ([@sabashavidze](https://github.com/shavidze))
