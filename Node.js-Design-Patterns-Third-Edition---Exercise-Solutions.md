@@ -174,6 +174,7 @@ No exercise in this chapter
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/06-streams/6.1-data-compression-efficiency.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/factordog/node-js-exercises/blob/main/06-streams/data-compression/index.ts) ([@factordog](https://github.com/factordog))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercieses/tree/main/streams/6.1/index.js) ([@sabashavidze](https://github.com/shavidze))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter6-streams/6.1/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### 6.2 Stream data processing
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercieses/tree/main/streams/6.2) ([@sabashavidze](https://github.com/shavidze))
@@ -184,6 +185,7 @@ No exercise in this chapter
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-06/6.2) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/tree/main/06-streams/6.2-stream-data-processing) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/factordog/node-js-exercises/blob/main/06-streams/stream-data-processing/index.ts) ([@factordog](https://github.com/factordog))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter6-streams/6.2/index.js) ([@ignatij](https://github.com/ignatij))
 
 
 ### 6.3 File share over TCP
@@ -191,11 +193,13 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/tree/main/06-Exercises/6.3-FileShare)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-06/6.3) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/tree/main/06-streams/6.3-file-share-over-tcp) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/tree/main/chapter6-streams/6.3) ([@ignatij](https://github.com/ignatij))
 
 ### 6.4 Animations with Readable streams
 
 - [Solution](https://github.com/hosseinnedaee/node-js-design-patterns-exercises/blob/main/6/6.4/animations-with-readable-streams.js) ([@hosseinnedaee](https://github.com/hosseinnedaee))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-06/6.4) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/ignatij/terminal-stormlight) ([@ignatij](https://github.com/ignatij))
 
 ## Chapter 7: Creational Design Patterns
 
