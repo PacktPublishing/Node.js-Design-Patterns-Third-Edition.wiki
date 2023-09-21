@@ -132,6 +132,7 @@ No exercise in this chapter
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/05-promises-async-patterns/5.1-promise-all.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/master/05-asynchronous-control-flow-patterns-with-promises-and-async-await/promise.all.mjs) ([@odoldotol](https://github.com/odoldotol/))
 - [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter5-async-control-patterns/5.1/index.js) ([@ignatij](https://github.com/ignatij))
+- [Solution](https://github.com/sgarmendia/NodeJS-design-patterns-exercises/blob/master/5_async_promises/5.1_promise_all/index.mjs) ([@sgarmendia](https://github.com/sgarmendia))
 
 ### 5.2 TaskQueue with promises
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/promises/5.2-taskqueue-with-promises) ([@sabashavidze](https://github.com/shavidze))
