@@ -109,6 +109,7 @@ No exercise in this chapter
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/master/04-asynchronous-control-flow-patterns-with-callbacks/listNestedFiles.mjs) ([@odoldotol](https://github.com/odoldotol/))
 - [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter4-async-control-flow/4.2/index.js) ([@ignatij](https://github.com/ignatij))
 - [Solution](https://github.com/sgarmendia/NodeJS-design-patterns-exercises/blob/master/4_async_callbacks/4.2_file_recursive/4.2_file_recursive.mjs) ([@sgarmendia](https://github.com/sgarmendia))
+- [Solution](https://github.com/ahmedeasa/NodeJs-Design-Patterns-Solutions/tree/main/ch-4/ex4.2) ([@ahmedeasa](https://github.com/ahmedeasa/NodeJs-Design-Patterns-Solutions))
 
 ### 4.3 Recursive find
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/async-callbacks/4.3-recursive-find)([@sabashavidze](https://github.com/shavidze))
