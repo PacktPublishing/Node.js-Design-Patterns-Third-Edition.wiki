@@ -27,7 +27,7 @@ No exercise in this chapter
 ## Chapter 3: Callbacks and Events
 
 ### 3.1 A simple event
-- [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex1-a-simple-event/index.js)
+- [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex1-a-simple-event/index.js) ([@hossam7amdy](https://github.com/hossam7amdy))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/blob/main/callbacks/3.1-simple-event/index.js) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.1-simple-event.js) ([@kasymbayaman](https://github.com/kasymbayaman))
@@ -41,7 +41,7 @@ No exercise in this chapter
 
 
 ### 3.2 Ticker
-- [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex2-ticker/index.js)
+- [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex2-ticker/index.js) ([@hossam7amdy](https://github.com/hossam7amdy))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/blob/main/callbacks/3.2-tiker/index.js) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.2/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://gist.github.com/stuartambient/7485f29ace060eb6600ca61195d590a6) ([@stuartambient](https://github.com/stuartambient/))
@@ -58,7 +58,7 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/newbenhd/e697c272e2f53ba9f65859e0c7725f97) ([@newbenhd](https://github.com/newbenhd))
 
 ### 3.3 A simple modification
-- [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex3-a-simple-modification/index.js)
+- [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex3-a-simple-modification/index.js) ([@hossam7amdy](https://github.com/hossam7amdy))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/blob/main/callbacks/3.3-simple-modification/index.js) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.3/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/03-callbacks-and-events/3.3-ticker-mod.js) ([@kasymbayaman](https://github.com/kasymbayaman))
@@ -70,7 +70,7 @@ No exercise in this chapter
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/e9e0ca248d64292faaf180e68664e6b68afdf5b2) ([@odoldotol](https://github.com/odoldotol/))
 
 ### 3.4 Playing with errors
-- [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex4-play-with-errors/index.js)
+- [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex4-play-with-errors/index.js) ([@hossam7amdy](https://github.com/hossam7amdy))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/blob/main/callbacks/3.4-playing-with-errors/index.js) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.4/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://gist.github.com/stuartambient/d7f4c16fb7af21b2ae8197bfabcb7ac1) ([@stuartambient](https://github.com/stuartambient/))
