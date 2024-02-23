@@ -208,6 +208,7 @@ No exercise in this chapter
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-06/6.3) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/tree/main/06-streams/6.3-file-share-over-tcp) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/tree/main/chapter6-streams/6.3) ([@ignatij](https://github.com/ignatij))
+- [Solution](https://github.com/jingen11/nodejs_design_pattern/tree/master/chapter6/chapter6_exercise/6.3) ([@jingen11](https://github.com/jingen11))
 
 ### 6.4 Animations with Readable streams
 
