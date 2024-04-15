@@ -224,6 +224,7 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/07-Exercises/7.1-ConsoleColor/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-07/7.1-Console-color-factor/index.mjs) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/07-creational-dpatterns/7.1-console-color-factory.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/a1fca7c2a62d74645f1f2743687393840a2597e8) ([@odoldotol](https://github.com/odoldotol/))
 
 ### 7.2 Request builder
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/creational-design-patterns/7.2-request-builder)([@sabashavidze](https://github.com/shavidze))
