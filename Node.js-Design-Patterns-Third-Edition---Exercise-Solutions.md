@@ -227,6 +227,7 @@ No exercise in this chapter
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-07/7.1-Console-color-factor/index.mjs) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/07-creational-dpatterns/7.1-console-color-factory.js) ([@kasymbayaman](https://github.com/kasymbayaman))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/a1fca7c2a62d74645f1f2743687393840a2597e8) ([@odoldotol](https://github.com/odoldotol/))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter7-creational-design-patterns/7.1/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### 7.2 Request builder
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/creational-design-patterns/7.2-request-builder)([@sabashavidze](https://github.com/shavidze))
@@ -234,6 +235,7 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/07-Exercises/7.2-RequestBuilder/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-07/7.2-Request-builder) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/07-creational-dpatterns/7.2-request-builder.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter7-creational-design-patterns/7.2/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### 7.3 A tamper-free queue
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/creational-design-patterns/7.3-tamper-free-queue)([@sabashavidze](https://github.com/shavidze))
@@ -241,6 +243,7 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/nebarf/6a02686a7fa57f0460a7d0d4e3897685) ([@nebarf](https://github.com/nebarf))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-07/7.3-A-tamper-free-queue/queue.mjs) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/07-creational-dpatterns/7.3-tamper-free-queue.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/tree/main/chapter7-creational-design-patterns/7.3) ([@ignatij](https://github.com/ignatij))
 
 ## Chapter 8: Structural Design Patterns
 
@@ -249,6 +252,7 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/CedricSch/6265bdce306f6367ec8d9ccbc2c0b7f5) ([@cedricsch](https://github.com/CedricSch))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.1-http-client-cache/axios-cache.js) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/08-structural-dpatterns/8.1-http-client-cache.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter8-structural-design-patterns/8.1/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### 8.2 Timestamped logs
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/structural-design-patterns/8.2-timestamped-logs)([@sabashavidze](https://github.com/shavidze))
@@ -256,6 +260,7 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/08-Exercises/8.2-TimestampedLogs/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.2-timestamped-logs/timestamped-logs.js) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/08-structural-dpatterns/8.2-timestamped-logs.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter8-structural-design-patterns/8.2/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### 8.3 Colored console output
 
@@ -263,18 +268,21 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/08-Exercises/8.3-ColoredConsole/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.3-colored-console-output/colored-console-output.js) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/08-structural-dpatterns/8.3-colored-console-output.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter8-structural-design-patterns/8.3/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### 8.4 Virtual filesystem
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/structural-design-patterns/8.4-virtual-filesystem)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/eslamelkholy/Nodejs-Design-Patterns-Virtual-File-System) ([@eslamelkholy](https://github.com/eslamelkholy))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.4-virtual-filesystem/virtual-filesystem.js) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/08-structural-dpatterns/8.4-virtual-filesystem.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/tree/main/chapter8-structural-design-patterns/8.4) ([@ignatij](https://github.com/ignatij))
 
 ### 8.5 The lazy buffer
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/structural-design-patterns/8.5-lazy-buffer)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/08-structural-design-patterns/exercise_8.5) ([@davide-88](https://github.com/davide-88))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-08/8.5-lazy-buffer/lazy-buffer.js) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/08-structural-dpatterns/8.5-lazy-buffer.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter8-structural-design-patterns/8.5/index.js) ([@ignatij](https://github.com/ignatij))
 
 ## Chapter 9: Behavioral Design Patterns
 
@@ -285,6 +293,7 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.1-LoggingStrategy/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-09/9.1-logging-with-strategy) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/09-behavioral-dpatterns/9.1-strategy-logging.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter9-behavioral-design-patterns/9.1/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### Exercise 9.2 Logging with Template
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/behavioral-design-patterns/9.2logging-with-template)([@sabashavidze](https://github.com/shavidze))
@@ -292,17 +301,20 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.2-LoggingTemplate/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-09/9.2-logging-with-template) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/09-behavioral-dpatterns/9.2-template-logging.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter9-behavioral-design-patterns/9.2/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### Exercise 9.3 Warehouse item
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/behavioral-design-patterns/9.3-warehouse-item)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/davide-88/node-js_design_patterns/tree/main/09-behavioral-design-patterns/exercise_9.3) ([@davide-88](https://github.com/davide-88))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-09/9.3-warehouse-item) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/09-behavioral-dpatterns/9.3-warehouse-item.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter9-behavioral-design-patterns/9.3/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### Exercise 9.4 Logging with Middleware
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/behavioral-design-patterns/9.4-logging-with-middleware)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-09/9.4-logging-middleware/index.js) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/09-behavioral-dpatterns/9.4-middleware-logging.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/tree/main/chapter9-behavioral-design-patterns/9.4) ([@ignatij](https://github.com/ignatij))
 
 ### Exercise 9.5 Queues with iterators
 
