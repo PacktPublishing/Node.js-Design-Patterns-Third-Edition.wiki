@@ -321,6 +321,7 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/09-Exercises/9.5-QueuesIterators/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-09/9.5-queues-with-iterators/AsyncQueue.js) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/09-behavioral-dpatterns/9.5-iterator-queues.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter9-behavioral-design-patterns/9.5/index.js) ([@ignatij](https://github.com/ignatij))
 
 ## Chapter 10: Universal JavaScript for Web Applications
 
@@ -348,19 +349,23 @@ No solution yet, please submit yours :)
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/11-Exercises/11.1-ProxyInitialization/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/blob/master/chap-11/11.1-proxy-with-pre-init-queues/wrapper.js) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/11-advanced-recipes/11.1-pre-init-proxy.js) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter11-advanced-recipes/11.1/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### 11.2 Batching and caching with callbacks
 
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-11/11.2-batching-and-caching-callback) ([@levanchien](https://github.com/levanchien))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/tree/main/11-advanced-recipes/11.2-batching-catching-cb) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/tree/main/chapter11-advanced-recipes/11.2) ([@ignatij](https://github.com/ignatij))
 
 ### 11.3 Deep async cancelable
 
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/tree/main/11-advanced-recipes/11.3-deep-async-cancelable) ([@kasymbayaman](https://github.com/kasymbayaman))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter11-advanced-recipes/11.3/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### 11.4 Compute farm
 
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-11/11.3-compute-farm) ([@levanchien](https://github.com/levanchien))
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/tree/main/chapter11-advanced-recipes/11.4) ([@ignatij](https://github.com/ignatij))
 
 
 ## Chapter 12: Scalability and Architectural Patterns
@@ -371,7 +376,7 @@ No solution yet, please submit yours :)
 
 ### 12.2 Exploring the Z-axis
 
-No solution yet, please submit yours :)
+- [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/tree/main/chapter12-scalability-patterns/12.2) ([@ignatij](https://github.com/ignatij))
 
 ### 12.3 Music addiction
 
