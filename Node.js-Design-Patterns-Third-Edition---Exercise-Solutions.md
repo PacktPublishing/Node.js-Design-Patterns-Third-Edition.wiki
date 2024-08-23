@@ -67,7 +67,7 @@ No exercise in this chapter
 - [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/tree/main/ch3/a-simple-modification) ([@dragons0458](https://github.com/Dragons0458))
 - [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/blob/master/exercise_3.3/) ([@alvaro-escalante](https://github.com/alvaro-escalante/))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.3) ([@levanchien](https://github.com/levanchien/))
-- [Solution](https://gist.github.com/r2abreu/18f063f5fe98a96759dd8c3d860af4f5) ([@r2abreu](https://github.com/r2abreu))
+- [Solution](https://github.com/r2abreu/nodejsdp/blob/master/code/03-callbacks-and-events/exercises/03-a-simple-modification/index.ts) ([@r2abreu](https://github.com/r2abreu))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/e9e0ca248d64292faaf180e68664e6b68afdf5b2) ([@odoldotol](https://github.com/odoldotol/))
 
 ### 3.4 Playing with errors
