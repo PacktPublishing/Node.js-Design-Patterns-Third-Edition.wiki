@@ -38,6 +38,7 @@ No exercise in this chapter
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.1) ([@levanchien](https://github.com/levanchien/))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/f71fe5f6559819a9d880a188263a089d95456982) ([@odoldotol](https://github.com/odoldotol/))
 - [Solution](https://gist.github.com/sgarmendia/566f3291a649d877cc258d8045f38b04) ([@sgarmendia](https://github.com/sgarmendia))
+- [Solution](https://github.com/r2abreu/nodejsdp/blob/master/code/03-callbacks-and-events/exercises/01-a-simple-event/index.ts) ([@r2abreu](https://github.com/r2abreu))
 
 
 ### 3.2 Ticker
