@@ -53,7 +53,7 @@ No exercise in this chapter
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/03-Exercises/3.2-Ticker/index.js) ([@CurtisSlone](https://github.com/CurtisSlone))
 - [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/tree/master/exercise_3.2) ([@alvaro-escalante](https://github.com/alvaro-escalante/))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.2) ([@levanchien](https://github.com/levanchien/))
-- [Solution](https://gist.github.com/r2abreu/f85ede2d88aaee1f9e8b7911a502ad02) ([@r2abreu](https://github.com/r2abreu))
+- [Solution](https://github.com/r2abreu/nodejsdp/blob/master/code/03-callbacks-and-events/exercises/02-ticker/index.ts) ([@r2abreu](https://github.com/r2abreu))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/925df59859691f5eaa475263e8381343e90b74d7) ([@odoldotol](https://github.com/odoldotol/))
 - [Solution](https://gist.github.com/sgarmendia/566f3291a649d877cc258d8045f38b04) ([@sgarmendia](https://github.com/sgarmendia))
 - [Solution](https://gist.github.com/newbenhd/e697c272e2f53ba9f65859e0c7725f97) ([@newbenhd](https://github.com/newbenhd))
