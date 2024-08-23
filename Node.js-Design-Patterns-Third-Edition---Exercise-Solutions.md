@@ -81,7 +81,7 @@ No exercise in this chapter
 - [Solution](https://github.com/Dragons0458/Node.js-Design-Patterns---Third-Edition/tree/main/ch3/playing-with-errors) ([@dragons0458](https://github.com/Dragons0458))
 - [Solution](https://github.com/alvaro-escalante/nodejs-design-patterns/tree/master/exercise_3.4) ([@alvaro-escalante](https://github.com/alvaro-escalante))
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.4) ([@levanchien](https://github.com/levanchien/))
-- [Solution](https://gist.github.com/r2abreu/65f2482f3416b1c6ae79411c5d45bd3a) ([@r2abreu](https://github.com/r2abreu))
+- [Solution](https://github.com/r2abreu/nodejsdp/blob/master/code/03-callbacks-and-events/exercises/04-playing-with-errors/index.ts) ([@r2abreu](https://github.com/r2abreu))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/9f4c5d337e48af6692c11291dc8aaae72d800ff5/03-callbacks-and-events/ticker.mjs) ([@odoldotol](https://github.com/odoldotol/))
 - [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter3-callbacks/3.4/index.js) ([@ignatij](https://github.com/ignatij))
 - [Solution](https://gist.github.com/newbenhd/4bc5ee1f5a60bf8ad76032435bdb73ba) ([@newbenhd](https://gist.github.com/newbenhd))
