@@ -57,6 +57,7 @@ No exercise in this chapter
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/925df59859691f5eaa475263e8381343e90b74d7) ([@odoldotol](https://github.com/odoldotol/))
 - [Solution](https://gist.github.com/sgarmendia/566f3291a649d877cc258d8045f38b04) ([@sgarmendia](https://github.com/sgarmendia))
 - [Solution](https://gist.github.com/newbenhd/e697c272e2f53ba9f65859e0c7725f97) ([@newbenhd](https://github.com/newbenhd))
+- [Solution](https://github.com/Sniper30/node.js-design-patterns-solutions/blob/main/03-solutions/ticker.js) ([Sniper30](https://github.com/Sniper30/))
 
 ### 3.3 A simple modification
 - [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex3-a-simple-modification/index.js) ([@hossam7amdy](https://github.com/hossam7amdy))
@@ -69,6 +70,7 @@ No exercise in this chapter
 - [Solution](https://github.com/levanchien/Node.js-Design-Patterns-Exercise/tree/master/chap-03/3.3) ([@levanchien](https://github.com/levanchien/))
 - [Solution](https://github.com/r2abreu/nodejsdp/blob/master/code/03-callbacks-and-events/exercises/03-a-simple-modification/index.ts) ([@r2abreu](https://github.com/r2abreu))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/e9e0ca248d64292faaf180e68664e6b68afdf5b2) ([@odoldotol](https://github.com/odoldotol/))
+- [Solution](https://github.com/Sniper30/node.js-design-patterns-solutions/blob/main/03-solutions/ticker.js) ([Sniper30](https://github.com/Sniper30/))
 
 ### 3.4 Playing with errors
 - [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex4-play-with-errors/index.js) ([@hossam7amdy](https://github.com/hossam7amdy))
@@ -85,6 +87,7 @@ No exercise in this chapter
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/blob/9f4c5d337e48af6692c11291dc8aaae72d800ff5/03-callbacks-and-events/ticker.mjs) ([@odoldotol](https://github.com/odoldotol/))
 - [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter3-callbacks/3.4/index.js) ([@ignatij](https://github.com/ignatij))
 - [Solution](https://gist.github.com/newbenhd/4bc5ee1f5a60bf8ad76032435bdb73ba) ([@newbenhd](https://gist.github.com/newbenhd))
+- [Solution](https://github.com/Sniper30/node.js-design-patterns-solutions/blob/main/03-solutions/ticker.js) ([Sniper30](https://github.com/Sniper30/))
 
 
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
