@@ -123,7 +123,7 @@ No exercise in this chapter
 - [Solution](https://github.com/ahmedeasa/NodeJs-Design-Patterns-Solutions/tree/main/ch-4/ex4.2) ([@ahmedeasa](https://github.com/ahmedeasa/NodeJs-Design-Patterns-Solutions))
 - [Solution](https://github.com/gwyndoln/Node.js-Design-Patterns-solutions/blob/main/4/4.2/index.js) ([@gwyndoln](https://github.com/gwyndoln))
 - [Solution](https://github.com/Sniper30/node.js-design-patterns-solutions/blob/main/04-solutions/nestedFiles.js) ([@Sniper30](https://github.com/Sniper30))
-
+- [Solution](https://github.com/VKeyPEDIdea/nodejs-design-pattern-solutions/blob/master/04-asynchronous-control-flow-patterns-with-callbacks/2-list-files-recursively/listNestedFiles.js) ([@VKeyPEDIdea](https://github.com/VKeyPEDIdea))
 
 ### 4.3 Recursive find
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/async-callbacks/4.3-recursive-find)([@sabashavidze](https://github.com/shavidze))
