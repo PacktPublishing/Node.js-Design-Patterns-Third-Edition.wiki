@@ -105,6 +105,7 @@ No exercise in this chapter
 - [Solution](https://github.com/ahmedeasa/NodeJs-Design-Patterns-Solutions/tree/main/ch-4/ex4.1) ([@ahmedeasa](https://github.com/ahmedeasa/NodeJs-Design-Patterns-Solutions))
 - [Solution](https://gist.github.com/r2abreu/6f05dbac34085288b7ba04b38912adc4) ([@r2abreu](https://github.com/r2abreu))
 - [Solution](https://github.com/Sniper30/node.js-design-patterns-solutions/blob/main/04-solutions/concatenation.js) ([@Sniper30](https://github.com/Sniper30))
+- [Solution](https://github.com/VKeyPEDIdea/nodejs-design-pattern-solutions/blob/master/04-asynchronous-control-flow-patterns-with-callbacks/1-concatFileSequence/concat.js) ([@VKeyPEDIdea](https://github.com/VKeyPEDIdea))
 
 ### 4.2 List files recursively
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/async-callbacks/4.2-list-files-recursively) ([@sabashavidze](https://github.com/shavidze))
