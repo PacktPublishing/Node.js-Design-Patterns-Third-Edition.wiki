@@ -58,6 +58,7 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/sgarmendia/566f3291a649d877cc258d8045f38b04) ([@sgarmendia](https://github.com/sgarmendia))
 - [Solution](https://gist.github.com/newbenhd/e697c272e2f53ba9f65859e0c7725f97) ([@newbenhd](https://github.com/newbenhd))
 - [Solution](https://github.com/Sniper30/node.js-design-patterns-solutions/blob/main/03-solutions/ticker.js) ([Sniper30](https://github.com/Sniper30/))
+- [Solution](https://gist.github.com/vassalloandrea/c3b913686d3f56fc0fa8c191a0a5930b) ([@vassalloandrea](https://github.com/vassalloandrea))
 
 ### 3.3 A simple modification
 - [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex3-a-simple-modification/index.js) ([@hossam7amdy](https://github.com/hossam7amdy))
