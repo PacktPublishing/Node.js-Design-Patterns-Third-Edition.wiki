@@ -72,6 +72,7 @@ No exercise in this chapter
 - [Solution](https://github.com/r2abreu/nodejsdp/blob/master/code/03-callbacks-and-events/exercises/03-a-simple-modification/index.ts) ([@r2abreu](https://github.com/r2abreu))
 - [Solution](https://github.com/odoldotol/Node.js-Design-Patterns-Prac/commit/454a9c3d754a9d5c8b52df4851f8ed464896ce7b) ([@odoldotol](https://github.com/odoldotol/))
 - [Solution](https://github.com/Sniper30/node.js-design-patterns-solutions/blob/main/03-solutions/ticker.js) ([Sniper30](https://github.com/Sniper30/))
+- [Solution](https://gist.github.com/vassalloandrea/9ad441630a1bbd8da12dd88adc1fdbf1) ([@vassalloandrea](https://github.com/vassalloandrea))
 
 ### 3.4 Playing with errors
 - [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex4-play-with-errors/index.js) ([@hossam7amdy](https://github.com/hossam7amdy))
