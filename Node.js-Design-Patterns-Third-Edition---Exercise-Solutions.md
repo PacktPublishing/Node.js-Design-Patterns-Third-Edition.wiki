@@ -27,6 +27,7 @@ No exercise in this chapter
 ## Chapter 3: Callbacks and Events
 
 ### 3.1 A simple event
+- [Solution](https://github.com/Teejeyahmad/Nodejs-Design-Patterns-Luciano-Solution-to-Exercises/tree/main/Chapter_3_Exercise/exercise_3.1) ([@teejey_ahmad](https://github.com/Teejeyahmad))
 - [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex1-a-simple-event/index.js) ([@hossam7amdy](https://github.com/hossam7amdy))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/blob/main/callbacks/3.1-simple-event/index.js) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
@@ -42,6 +43,7 @@ No exercise in this chapter
 
 
 ### 3.2 Ticker
+- [Solution](https://github.com/Teejeyahmad/Nodejs-Design-Patterns-Luciano-Solution-to-Exercises/tree/main/Chapter_3_Exercise/exercise_3.2) ([@teejey_ahmad](https://github.com/Teejeyahmad))
 - [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex2-ticker/index.js) ([@hossam7amdy](https://github.com/hossam7amdy))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/blob/main/callbacks/3.2-tiker/index.js) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.2/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
@@ -61,6 +63,7 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/vassalloandrea/c3b913686d3f56fc0fa8c191a0a5930b) ([@vassalloandrea](https://github.com/vassalloandrea))
 
 ### 3.3 A simple modification
+- [Solution](https://github.com/Teejeyahmad/Nodejs-Design-Patterns-Luciano-Solution-to-Exercises/tree/main/Chapter_3_Exercise/exercise_3.3) ([@teejey_ahmad](https://github.com/Teejeyahmad))
 - [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex3-a-simple-modification/index.js) ([@hossam7amdy](https://github.com/hossam7amdy))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/blob/main/callbacks/3.3-simple-modification/index.js) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.3/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
@@ -75,6 +78,7 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/vassalloandrea/9ad441630a1bbd8da12dd88adc1fdbf1) ([@vassalloandrea](https://github.com/vassalloandrea))
 
 ### 3.4 Playing with errors
+- [Solution](https://github.com/Teejeyahmad/Nodejs-Design-Patterns-Luciano-Solution-to-Exercises/tree/main/Chapter_3_Exercise/exercise_3.4) ([@teejey_ahmad](https://github.com/Teejeyahmad))
 - [Solution](https://github.com/hossam7amdy/software-development/blob/main/07-node-design-patterns/ch03-callbacks-and-events/ex4-play-with-errors/index.js) ([@hossam7amdy](https://github.com/hossam7amdy))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/blob/main/callbacks/3.4-playing-with-errors/index.js) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/3/3.4/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
@@ -91,6 +95,8 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/newbenhd/4bc5ee1f5a60bf8ad76032435bdb73ba) ([@newbenhd](https://gist.github.com/newbenhd))
 - [Solution](https://github.com/Sniper30/node.js-design-patterns-solutions/blob/main/03-solutions/ticker.js) ([Sniper30](https://github.com/Sniper30/))
 
+### 3.5 Disk bloat finder
+- [Solution](https://github.com/Teejeyahmad/Nodejs-Design-Patterns-Luciano-Solution-to-Exercises/tree/main/Chapter_3_Exercise/exercise_3.5) ([@teejey_ahmad](https://github.com/Teejeyahmad))
 
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
 
@@ -108,6 +114,7 @@ No exercise in this chapter
 - [Solution](https://gist.github.com/r2abreu/6f05dbac34085288b7ba04b38912adc4) ([@r2abreu](https://github.com/r2abreu))
 - [Solution](https://github.com/Sniper30/node.js-design-patterns-solutions/blob/main/04-solutions/concatenation.js) ([@Sniper30](https://github.com/Sniper30))
 - [Solution](https://github.com/VKeyPEDIdea/nodejs-design-pattern-solutions/blob/master/04-asynchronous-control-flow-patterns-with-callbacks/1-concatFileSequence/concat.js) ([@VKeyPEDIdea](https://github.com/VKeyPEDIdea))
+
 
 ### 4.2 List files recursively
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/async-callbacks/4.2-list-files-recursively) ([@sabashavidze](https://github.com/shavidze))
