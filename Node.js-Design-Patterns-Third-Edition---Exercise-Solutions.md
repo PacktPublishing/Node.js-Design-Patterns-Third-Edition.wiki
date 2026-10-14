@@ -101,6 +101,7 @@ No exercise in this chapter
 ## Chapter 4: Asynchronous Control Flow Patterns with Callbacks
 
 ### 4.1 File concatenation
+- [Solution](https://github.com/Teejeyahmad/Nodejs-Design-Patterns-Luciano-Solution-to-Exercises/tree/main/Chapter_4_Exercise/exercise_4.1) ([@teejey_ahmad](https://github.com/Teejeyahmad))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/async-callbacks/4.1-file-concatenation) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://github.com/kasymbayaman/node.js-design-patterns-solutions/blob/main/04-callback-patterns/4.1-file-concat.js) ([@kasymbayaman](https://github.com/kasymbayaman))
