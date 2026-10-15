@@ -118,6 +118,7 @@ No exercise in this chapter
 
 
 ### 4.2 List files recursively
+- [Solution](https://github.com/Teejeyahmad/Nodejs-Design-Patterns-Luciano-Solution-to-Exercises/tree/main/Chapter_4_Exercise/exercise_4.2) ([@teejey_ahmad](https://github.com/Teejeyahmad))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/async-callbacks/4.2-list-files-recursively) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.2/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://github.com/MattLongCode/katas/blob/master/node-design-pattern-solutions/chapters/4/4.2_list_files_recursively/listNestedFiles.js) ([@MattLongCode](https://github.com/MattLongCode))
@@ -136,6 +137,7 @@ No exercise in this chapter
 - [Solution](https://github.com/VKeyPEDIdea/nodejs-design-pattern-solutions/blob/master/04-asynchronous-control-flow-patterns-with-callbacks/2-list-files-recursively/listNestedFiles.js) ([@VKeyPEDIdea](https://github.com/VKeyPEDIdea))
 
 ### 4.3 Recursive find
+- [Solution](https://github.com/Teejeyahmad/Nodejs-Design-Patterns-Luciano-Solution-to-Exercises/tree/main/Chapter_4_Exercise/exercise_4.3) ([@teejey_ahmad](https://github.com/Teejeyahmad))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/async-callbacks/4.3-recursive-find)([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/4/4.3/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://gist.github.com/stuartambient/b96fcb65d58e2916cad6f84ab380337c) ([@stuartambient](https://github.com/stuartambient))
