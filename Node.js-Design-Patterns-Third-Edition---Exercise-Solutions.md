@@ -154,6 +154,9 @@ No exercise in this chapter
 - [Solution](https://github.com/gwyndoln/Node.js-Design-Patterns-solutions/tree/main/4/4.3) ([@gwyndoln](https://github.com/gwyndoln))
 - [Solution](https://github.com/Sniper30/node.js-design-patterns-solutions/blob/main/04-solutions/recursiveFind.js) ([@Sniper30](https://github.com/Sniper30))
 
+### 4.4 Broken links checker
+- [Solution](https://github.com/Teejeyahmad/Nodejs-Design-Patterns-Luciano-Solution-to-Exercises/tree/main/Chapter_4_Exercise/exercise_4.4) ([@teejey_ahmad](https://github.com/Teejeyahmad))
+
 ## Chapter 5: Asynchronous Control Flow Patterns with Promises and Async/Await
 
 ### 5.1 Dissecting `Promise.all()`
