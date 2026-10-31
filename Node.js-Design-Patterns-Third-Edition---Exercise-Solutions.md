@@ -160,6 +160,7 @@ No exercise in this chapter
 ## Chapter 5: Asynchronous Control Flow Patterns with Promises and Async/Await
 
 ### 5.1 Dissecting `Promise.all()`
+- [Solution](https://github.com/Teejeyahmad/Nodejs-Design-Patterns-Luciano-Solution-to-Exercises/tree/main/Chapter_5_Exercise/exercise_5.1) ([@teejey_ahmad](https://github.com/Teejeyahmad))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/blob/main/promises/5.1-dissecting-promise-all/index.js) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/enricoschaaf/node-js-design-patterns-exercises/blob/main/exercises/5/5.1/index.mjs) ([@enricoschaaf](https://github.com/enricoschaaf/))
 - [Solution](https://github.com/Jack-Barry/Node.js-Design-Patterns-Third-Edition/blob/chapters/5/05-asynchronous-control-flow-patterns-with-promises-and-async-await/eoc-exercises/5_1_promise_all.js) ([@Jack-Barry](https://github.com/Jack-Barry))
@@ -172,6 +173,7 @@ No exercise in this chapter
 - [Solution](https://github.com/ahmedeasa/NodeJs-Design-Patterns-Solutions/tree/main/ch-5/ex5.1) ([@ahmedeasa](https://github.com/ahmedeasa/NodeJs-Design-Patterns-Solutions))
 
 ### 5.2 TaskQueue with promises
+- [Solution](https://github.com/Teejeyahmad/Nodejs-Design-Patterns-Luciano-Solution-to-Exercises/tree/main/Chapter_5_Exercise/exercise_5.2) ([@teejey_ahmad](https://github.com/Teejeyahmad))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/promises/5.2-taskqueue-with-promises) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/Jack-Barry/Node.js-Design-Patterns-Third-Edition/blob/chapters/5/05-asynchronous-control-flow-patterns-with-promises-and-async-await/eoc-exercises/5_2_TaskQueue_async_await.js) ([@Jack-Barry](https://github.com/Jack-Barry))
 - [Solution](https://github.com/CurtisSlone/Node-Design-Patterns-Exercises/blob/main/05-Exercises/5.2-TaskQueues/index.js)([@CurtisSlone](https://github.com/CurtisSlone))
@@ -191,6 +193,7 @@ No exercise in this chapter
 - [Solution](https://github.com/ignatij/nodejs-design-patterns-exercises/blob/main/chapter5-async-control-patterns/5.3/index.js) ([@ignatij](https://github.com/ignatij))
 
 ### 5.4 An asynchronous `map()`
+- [Solution](https://github.com/Teejeyahmad/Nodejs-Design-Patterns-Luciano-Solution-to-Exercises/tree/main/Chapter_5_Exercise/exercise_5.4) ([@teejey_ahmad](https://github.com/Teejeyahmad))
 - [Solution](https://github.com/shavidze/nodejs_design_patterns_exercises/tree/main/promises/5.4-async-map) ([@sabashavidze](https://github.com/shavidze))
 - [Solution](https://github.com/Jack-Barry/Node.js-Design-Patterns-Third-Edition/blob/chapters/5/05-asynchronous-control-flow-patterns-with-promises-and-async-await/eoc-exercises/5_4_async_map.js) ([@Jack-Barry](https://github.com/Jack-Barry))
 - [Solution](https://gist.github.com/stuartambient/24641833137b50e653a451cbca2c13d2) ([@stuartambient](https://github.com/stuartambient))
